@@ -237,6 +237,7 @@ export const iVEG: Record<IngId, IngredientItem> = {
       szt: 180,
     },
     nutrientsPer100g: [0.2, 3.9, 0.9],
+    price: 17,
   },
 
   tomato_small: {
@@ -571,7 +572,7 @@ export const iVEG: Record<IngId, IngredientItem> = {
       plas: 5,
     },
     nutrientsPer100g: [0.8, 17.8, 1.8],
-    price: 25,
+    price: 18,
   },
 
   celery_root: {
@@ -858,9 +859,10 @@ export const iVEG: Record<IngId, IngredientItem> = {
     subType: "gee",
     color: "#72A85A",
     unitWeights: { szt: 250 },
-    kcalPer100g: 13,
-    nutrientsPer100g: [0.2, 2.2, 1.5],
-    price: 8,
+    kcalPer100g: 17,
+    nutrientsPer100g: [0.2, 0.9, 2.3],
+    price: 16,
+    verified: true,
   },
 
   brussels_sprouts: {
@@ -1074,10 +1076,12 @@ export const iVEG: Record<IngId, IngredientItem> = {
     isVeg: true,
     color: "#2C2A29",
     subType: "msh",
-    kcalPer100g: 300,
-    nutrientsPer100g: [0.5, 65.0, 10.0],
+    kcalPer100g: 386,
+    nutrientsPer100g: [0.6, 70.2, 4.9],
     unitWeights: {
       opak: 50,
     },
+    price: 128.8,
+    verified: true,
   },
 };

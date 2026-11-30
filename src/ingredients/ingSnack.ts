@@ -272,11 +272,13 @@ export const iSNK: Record<IngId, IngredientItem> = {
     type: "snk",
     subType: "bis",
     color: "#E6B98C",
-    kcalPer100g: 380,
+    kcalPer100g: 378,
     unitWeights: {
       opak: 200,
     },
-    nutrientsPer100g: [6, 72, 8],
+    nutrientsPer100g: [3.8, 76.5, 8.5],
+    price: 20,
+    verified: true,
   },
 
   wafers_cream: {

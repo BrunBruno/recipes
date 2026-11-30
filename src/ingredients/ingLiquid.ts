@@ -21,6 +21,8 @@ type IngId =
   | "honey"
   | "maggi"
   | "soy_sauce"
+  | "soy_sauce_dark"
+  | "soy_sauce_light"
   | "pickled_cucumber_brine"
 
   //// JUICES ////
@@ -275,6 +277,27 @@ export const iLIQ: Record<IngId, IngredientItem> = {
       lz: 15,
     },
     nutrientsPer100g: [0.6, 4.9, 8],
+    price: 43.3,
+  },
+
+  soy_sauce_dark: {
+    name: "Sos sojowy ciemny",
+    type: "liq",
+    color: "#5C4033",
+    kcalPer100g: 70,
+    unitWeights: { lz: 15 },
+    nutrientsPer100g: [0, 5, 8],
+    price: 43.3,
+  },
+
+  soy_sauce_light: {
+    name: "Sos sojowy jasny",
+    type: "liq",
+    color: "#A67C52",
+    kcalPer100g: 53,
+    unitWeights: { lz: 15 },
+    nutrientsPer100g: [0, 4, 6],
+    price: 43.3,
   },
 
   pickled_cucumber_brine: {
@@ -329,6 +352,7 @@ export const iLIQ: Record<IngId, IngredientItem> = {
       lzi: 5,
     },
     nutrientsPer100g: [0.1, 8, 0.4],
+    price: 56,
   },
 
   juice_multivitamin_green: {

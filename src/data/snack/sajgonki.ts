@@ -1,4 +1,5 @@
 import { iFAT } from "../../ingredients/ingFat";
+import { iFRT } from "../../ingredients/ingFruit";
 import { iGRN } from "../../ingredients/ingGrain";
 import { iHRB } from "../../ingredients/ingHerb";
 import { iLIQ } from "../../ingredients/ingLiquid";
@@ -14,11 +15,11 @@ const sajgonki: Recipe = {
   name: "Sajgonki",
   type: "snack",
   country: "VNM",
-  images: [""],
-  time: 60,
+  images: ["sajgonki"],
+  time: 120,
   portions: portions,
-  taste: null,
-  difficulty: null,
+  taste: 3,
+  difficulty: 5,
   ingredients: [
     {
       title: "Sajgonki",
@@ -48,8 +49,8 @@ const sajgonki: Recipe = {
         { ing: iLIQ.water, amount: 3, unit: "lz" },
         { ing: iOTH.sugar, amount: 3, unit: "lz" },
         { ing: iVEG.pepper_chili, amount: 1, unit: "szt" },
+        { ing: iFRT.lime, amount: 0.5, unit: "szt" },
         { ing: iVEG.garlic, amount: 1, unit: "zbk" },
-        { ing: iLIQ.lime_juice, amount: 3, unit: "lz" },
         { ing: iLIQ.soy_sauce, amount: 2, unit: "lz" },
       ],
     },

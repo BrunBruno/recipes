@@ -32,6 +32,8 @@ type IngId =
   | "lemongrass"
   | "fresh_coriander"
   | "fresh_mint"
+  | "fresh_dill"
+  | "greens_mix"
 
   //// SPROUTS ////
   | "radish_sprouts";
@@ -303,6 +305,7 @@ export const iHRB: Record<IngId, IngredientItem> = {
       peto: 50,
     },
     nutrientsPer100g: [0.7, 4.4, 3.3],
+    price: 100,
   },
 
   parsley: {
@@ -319,7 +322,7 @@ export const iHRB: Record<IngId, IngredientItem> = {
       lz: 9,
     },
     nutrientsPer100g: [0.8, 6.3, 3],
-    price: 311.3,
+    price: 100,
   },
 
   spring_onion: {
@@ -403,6 +406,34 @@ export const iHRB: Record<IngId, IngredientItem> = {
       lst: 0.5,
       lz: 2,
     },
+    price: 100,
+  },
+
+  fresh_dill: {
+    name: "Świeży koperek",
+    type: "hrb",
+    isVeg: true,
+    subType: "fhr",
+    color: "#4CAF50",
+    kcalPer100g: 43,
+    unitWeights: {
+      szk: 10,
+    },
+    nutrientsPer100g: [1, 7, 4],
+  },
+
+  greens_mix: {
+    name: "Mix zieleniny",
+    type: "hrb",
+    isVeg: true,
+    subType: "fhr",
+    color: "#66BB6A",
+    kcalPer100g: 35,
+    unitWeights: {
+      szk: 10,
+    },
+    nutrientsPer100g: [1, 6, 3],
+    price: 66.7,
   },
 
   //// SPROUTS ////

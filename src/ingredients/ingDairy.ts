@@ -432,11 +432,13 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFF8E7",
-    kcalPer100g: 392,
+    kcalPer100g: 396,
     unitWeights: {
       opak: 250,
     },
-    nutrientsPer100g: [40, 4.9, 3.4],
+    nutrientsPer100g: [40, 4.5, 4.5],
+    price: 28,
+    verified: true,
   },
 
   mozzarella: {

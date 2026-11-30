@@ -6,6 +6,7 @@ type IngId =
   | "apple_green"
   | "apple_champion"
   | "apple_jonagold"
+  | "grojec_apples"
   | "pear"
   | "rocha_pear"
   | "fig"
@@ -122,6 +123,17 @@ export const iFRT: Record<IngId, IngredientItem> = {
       szt: 180,
     },
     price: 5,
+  },
+
+  grojec_apples: {
+    name: "Jabłka grójeckie",
+    type: "frt",
+    group: "apple",
+    color: "#D94F45",
+    kcalPer100g: 52,
+    unitWeights: { szt: 180 },
+    nutrientsPer100g: [0, 14, 0],
+    price: 6,
   },
 
   pear: {
@@ -519,6 +531,7 @@ export const iFRT: Record<IngId, IngredientItem> = {
       szt: 60,
     },
     nutrientsPer100g: [0.2, 11, 0.7],
+    price: 28,
   },
 
   lemon: {

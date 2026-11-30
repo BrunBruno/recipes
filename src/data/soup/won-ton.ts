@@ -13,11 +13,11 @@ const zupaWonton: Recipe = {
   name: "Won Ton",
   type: "soup",
   country: "CHN",
-  images: [""],
-  time: 195,
+  images: ["won-ton", "won-ton-2"],
+  time: 240,
   portions: portions,
-  taste: null,
-  difficulty: null,
+  taste: 3,
+  difficulty: 4,
   ingredients: [
     {
       title: "Bulion",

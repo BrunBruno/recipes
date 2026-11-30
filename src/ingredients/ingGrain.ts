@@ -35,6 +35,7 @@ type IngId =
   | "rice_noodles"
   | "thin_rice_noodles"
   | "egg_noodles"
+  | "konjac_noodles"
 
   //// PROCESSED ////
   | "rice_paper"
@@ -436,11 +437,13 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Cienki makaron ryżowy",
     type: "grn",
     color: "#F5F5F0",
-    kcalPer100g: 364,
-    nutrientsPer100g: [0.6, 82.0, 7.0],
+    kcalPer100g: 354,
+    nutrientsPer100g: [0.7, 78.5, 7.8],
     unitWeights: {
       opak: 200,
     },
+    price: 27.5,
+    verified: true,
   },
 
   egg_noodles: {
@@ -449,11 +452,19 @@ export const iGRN: Record<IngId, IngredientItem> = {
     color: "#E5C158",
     kcalPer100g: 354,
     nutrientsPer100g: [3, 67, 13],
-    unitWeights: {
-      opak: 250,
-    },
+    unitWeights: { opak: 250 },
     price: 24,
     verified: true,
+  },
+
+  konjac_noodles: {
+    name: "Makaron konjac",
+    type: "grn",
+    color: "#FAFAFA",
+    kcalPer100g: 10,
+    unitWeights: { opak: 200 },
+    nutrientsPer100g: [0, 0, 0],
+    price: 20.4,
   },
 
   //// PROCESSED ////
@@ -553,6 +564,7 @@ export const iGRN: Record<IngId, IngredientItem> = {
       lzi: 2,
     },
     nutrientsPer100g: [0, 86, 0],
+    price: 150,
   },
 
   wonton_dough: {

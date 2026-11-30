@@ -80,6 +80,7 @@ export const iFAT: Record<IngId, IngredientItem> = {
     unitWeights: { lz: 15, lzi: 5 },
     kcalPer100g: 884,
     nutrientsPer100g: [100, 0, 0],
+    price: 60,
   },
 
   avocado_oil: {

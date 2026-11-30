@@ -12,6 +12,7 @@ type IngId =
   | "dumplings_uszka"
   | "dumplings_pelmeni"
   | "dumplings_wonton"
+  | "dumplings_asian"
   | "dumplings_pierogi_meat"
   | "dumplings_pierogi_ruskie"
   | "dumplings_pierogi_spinach"
@@ -78,7 +79,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_potato_meat: {
     name: "Pyzy mięsne",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#D8C2A5",
     kcalPer100g: 185,
@@ -91,7 +92,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_uszka: {
     name: "Mrożone uszka",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#D6B27A",
     kcalPer100g: 230,
@@ -103,7 +104,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_pelmeni: {
     name: "Pielmieni",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#E8D5BD",
     kcalPer100g: 250,
@@ -116,7 +117,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_wonton: {
     name: "Mrożone pierożki Won Ton",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#D9B77A",
     kcalPer100g: 220,
@@ -126,9 +127,22 @@ export const iDLS: Record<IngId, IngredientItem> = {
     },
   },
 
+  dumplings_asian: {
+    name: "Pierożki azjatyckie",
+    type: "dls",
+    subType: "fro",
+    color: "#E6C9A8",
+    kcalPer100g: 220,
+    unitWeights: {
+      opak: 400,
+    },
+    nutrientsPer100g: [8, 30, 8],
+    price: 71.4,
+  },
+
   tortellini_meat: {
     name: "Tortellini z mięsem",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#D9A15B",
     kcalPer100g: 213,
@@ -142,7 +156,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_pierogi_meat: {
     name: "Pierogi z mięsem",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#E8D0B8",
     kcalPer100g: 235,
@@ -156,7 +170,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_pierogi_ruskie: {
     name: "Pierogi ruskie",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#E5D2B8",
     kcalPer100g: 177,
@@ -170,7 +184,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_pierogi_spinach: {
     name: "Pierogi ze szpinakiem",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#C2D4A8",
     kcalPer100g: 185,
@@ -182,7 +196,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_pierogi_cheese: {
     name: "Pierogi z serem",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#F2E8D0",
     kcalPer100g: 230,
@@ -194,7 +208,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   dumplings_pierogi_strawberry: {
     name: "Pierogi z truskawkami",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#E57373",
     kcalPer100g: 183,
@@ -209,7 +223,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   croquettes_meat: {
     name: "Krokiety z mięsem",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#C47A3C",
     kcalPer100g: 233,
@@ -223,7 +237,7 @@ export const iDLS: Record<IngId, IngredientItem> = {
 
   onion_rings: {
     name: "Krążki cebulowe",
-    type: "jar",
+    type: "dls",
     subType: "fro",
     color: "#D9A24A",
     kcalPer100g: 320,

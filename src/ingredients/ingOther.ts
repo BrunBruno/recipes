@@ -119,6 +119,7 @@ export const iOTH: Record<IngId, IngredientItem> = {
       szk: 250,
     },
     nutrientsPer100g: [0, 60, 0],
+    price: 36,
   },
 
   //// OTHER ////

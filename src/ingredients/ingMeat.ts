@@ -46,6 +46,7 @@ type IngId =
   | "beef_round"
   | "beef_shoulder"
   | "beef_shank"
+  | "beef_soup_cut"
 
   //// MUTTON ////
   | "mutton"
@@ -198,10 +199,9 @@ export const iMET: Record<IngId, IngredientItem> = {
     subType: "pou",
     color: "#8D3B3B",
     kcalPer100g: 119,
-    unitWeights: {
-      opak: 450,
-    },
+    unitWeights: { opak: 450 },
     nutrientsPer100g: [4.8, 1.5, 17],
+    price: 11.1,
   },
 
   //////////////////////////////
@@ -502,6 +502,16 @@ export const iMET: Record<IngId, IngredientItem> = {
     price: 45,
   },
 
+  beef_soup_cut: {
+    name: "Porcja rosołowa wołowa",
+    type: "met",
+    color: "#B56A52",
+    kcalPer100g: 180,
+    unitWeights: { opak: 500 },
+    nutrientsPer100g: [12, 0, 18],
+    price: 27.9,
+  },
+
   //////////////////////////////
 
   mutton: {
@@ -770,6 +780,7 @@ export const iMET: Record<IngId, IngredientItem> = {
     color: "#BFAE9A",
     kcalPer100g: 270,
     nutrientsPer100g: [23, 2, 14],
+    price: 24,
   },
 
   white_sausages: {

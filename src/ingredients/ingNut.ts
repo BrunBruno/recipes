@@ -130,12 +130,14 @@ export const iNUT: Record<IngId, IngredientItem> = {
     type: "nut",
     subType: "ben",
     color: "#5D4037",
-    kcalPer100g: 228,
+    kcalPer100g: 309,
     unitWeights: {
       lz: 7.5,
       lzi: 2.5,
     },
-    nutrientsPer100g: [13, 20, 20],
+    nutrientsPer100g: [11, 13, 24],
+    price: 55,
+    verified: true,
   },
 
   coffee: {
