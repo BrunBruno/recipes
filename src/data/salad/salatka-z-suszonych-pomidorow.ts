@@ -35,7 +35,7 @@ const salatkaZSuszonychPomidorow: Recipe = {
       items: [
         { ing: iFAT.sun_dried_tomato_oil, amount: 6, unit: "lz", kw: true },
         { ing: iSAU.ketchup, amount: 3, unit: "lz" },
-        { ing: iSAU.kremser_mustard, amount: 1, unit: "lzi" },
+        { ing: iSAU.mustard_kremser, amount: 1, unit: "lzi" },
         { ing: iLIQ.warm_water, amount: 1, unit: "lz" },
         { ing: iSPC.sea_salt },
       ],

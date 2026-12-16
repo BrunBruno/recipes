@@ -1,18 +1,7 @@
 import type { IngredientItem } from "../types";
 
 type IngId =
-  //// FISHES ////
-  | "canned_tuna"
-  | "smoked_salmon"
-  | "smoked_mackerel"
-  | "fish_sticks"
-  | "sardines_in_oil"
-  | "herring_in_oil"
-  | "herring_in_tomato_sauce"
-  | "herring_in_vinegar"
-  | "mackerel_in_tomato_sauce"
-  | "anchovies"
-  | "pickled_herring"
+  //// 1. RYBY ŚWIEŻE I FILETY ////
   | "pollock"
   | "hake"
   | "halibut"
@@ -20,28 +9,41 @@ type IngId =
   | "carp"
   | "rainbow_trout"
   | "dorada"
-  | "cod_fillet"
-  | "salmon_fillet"
-  | "rainbow_trout_fillet"
+  | "cod_fillet" // fillet_cod
+  | "salmon_fillet" // fillet_salmon
+  | "rainbow_trout_fillet" // fillet_rainbow_trout
 
-  //// SEA FOOD ////
-  | "squid_frozen_ready"
+  //// 2. RYBY WĘDZONE, PRZETWORZONE I Z PUSZKI ////
+  | "smoked_salmon" // salmon_smoked
+  | "smoked_mackerel" // mackerel_smoked
+  | "fish_sticks"
+  | "canned_tuna" // tuna_canned
+  | "sardines_in_oil"
+  | "herring_in_oil"
+  | "herring_in_tomato_sauce"
+  | "herring_in_vinegar"
+  | "pickled_herring" // herring_pickled
+  | "mackerel_in_tomato_sauce"
+  | "anchovies"
+
+  //// 3. OWOCE MORZA ////
   | "shrimp"
   | "surimi"
-  | "frozen_squid"
-  | "frozen_octopus"
-  | "frozen_seafood_mix";
+  | "frozen_squid" // squid_frozen
+  | "squid_frozen_ready" // squid_breaded_frozen
+  | "frozen_octopus" // octopus_frozen
+  | "frozen_seafood_mix"; // seafood_mix_frozen
 
 export const iFSH: Record<IngId, IngredientItem> = {
-  //////////////////////////////
+  //// 1. RYBY ŚWIEŻE I FILETY ////
   pollock: {
     name: "Mintaj",
     type: "fsh",
     color: "#ECEFF1",
-    kcalPer100g: 68,
     unitWeights: {
       szt: 250,
     },
+    kcalPer100g: 68,
     nutrientsPer100g: [0.8, 0, 15.1],
     price: 54.9,
     verified: true,
@@ -51,10 +53,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Morszczuk",
     type: "fsh",
     color: "#ECEFF1",
-    kcalPer100g: 90,
     unitWeights: {
       szt: 250,
     },
+    kcalPer100g: 90,
     nutrientsPer100g: [0.8, 1, 18],
   },
 
@@ -62,10 +64,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Halibut",
     type: "fsh",
     color: "#E0E0E0",
-    kcalPer100g: 140,
     unitWeights: {
       szt: 400,
     },
+    kcalPer100g: 140,
     nutrientsPer100g: [0, 8, 20],
   },
 
@@ -73,10 +75,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Panga",
     type: "fsh",
     color: "#ECEFF1",
-    kcalPer100g: 92,
     unitWeights: {
       szt: 300,
     },
+    kcalPer100g: 92,
     nutrientsPer100g: [0, 2, 16],
   },
 
@@ -84,10 +86,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Karp",
     type: "fsh",
     color: "#A1887F",
-    kcalPer100g: 127,
     unitWeights: {
       szt: 1000,
     },
+    kcalPer100g: 127,
     nutrientsPer100g: [5, 3, 20],
   },
 
@@ -95,11 +97,11 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Pstrąg tęczowy",
     type: "fsh",
     color: "#FF8A65",
-    kcalPer100g: 162,
     unitWeights: {
       szt: 350,
       opak: 700,
     },
+    kcalPer100g: 162,
     nutrientsPer100g: [10, 0, 18.1],
     price: 36.9,
     verified: true,
@@ -109,11 +111,11 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Dorada",
     type: "fsh",
     color: "#FFB74D",
-    kcalPer100g: 115,
     unitWeights: {
       szt: 400,
       opak: 800,
     },
+    kcalPer100g: 115,
     nutrientsPer100g: [3.5, 0, 20],
     price: 54.9,
   },
@@ -122,10 +124,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Filet z dorsza",
     type: "fsh",
     color: "#F5F5F5",
-    kcalPer100g: 82,
     unitWeights: {
       szt: 200,
     },
+    kcalPer100g: 82,
     nutrientsPer100g: [0.5, 0.2, 18],
     price: 80,
   },
@@ -134,11 +136,11 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Filet z łososia",
     type: "fsh",
     color: "#FF7043",
-    kcalPer100g: 242,
     unitWeights: {
       szt: 200,
       opak: 500,
     },
+    kcalPer100g: 242,
     nutrientsPer100g: [18, 0, 20],
     price: 80,
     verified: true,
@@ -148,26 +150,25 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Filet z pstrąga tęczowego",
     type: "fsh",
     color: "#FF8A65",
-    kcalPer100g: 148,
     unitWeights: {
       szt: 350,
       opak: 700,
     },
+    kcalPer100g: 148,
     nutrientsPer100g: [7, 0, 20],
     price: 60,
   },
 
-  //// PROCESSED FISH ////
-
+  //// 2. RYBY WĘDZONE, PRZETWORZONE I Z PUSZKI ////
   smoked_salmon: {
     name: "Łosoś wędzony",
     type: "fsh",
     color: "#FF8A65",
-    kcalPer100g: 176,
     unitWeights: {
       opak: 100,
       plas: 30,
     },
+    kcalPer100g: 176,
     nutrientsPer100g: [11, 0, 19],
     price: 120,
     verified: true,
@@ -177,10 +178,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Makrela wędzona",
     type: "fsh",
     color: "#78909C",
-    kcalPer100g: 305,
     unitWeights: {
       szt: 300,
     },
+    kcalPer100g: 305,
     nutrientsPer100g: [25, 0, 19],
   },
 
@@ -188,10 +189,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     name: "Paluszki rybne",
     type: "fsh",
     color: "#F76707",
-    kcalPer100g: 220,
     unitWeights: {
       szt: 30,
     },
+    kcalPer100g: 220,
     nutrientsPer100g: [12, 10, 13],
   },
 
@@ -200,10 +201,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     type: "fsh",
     subType: "can",
     color: "#B79268",
-    kcalPer100g: 120,
     unitWeights: {
       opak: 160,
     },
+    kcalPer100g: 120,
     nutrientsPer100g: [1, 0, 26],
   },
 
@@ -212,10 +213,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     type: "fsh",
     subType: "can",
     color: "#FCC419",
-    kcalPer100g: 208,
     unitWeights: {
       opak: 120,
     },
+    kcalPer100g: 208,
     nutrientsPer100g: [11, 11, 25],
   },
 
@@ -224,10 +225,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     type: "fsh",
     subType: "can",
     color: "#FCC419",
-    kcalPer100g: 230,
     unitWeights: {
       opak: 150,
     },
+    kcalPer100g: 230,
     nutrientsPer100g: [17, 20, 16],
   },
 
@@ -236,10 +237,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     type: "fsh",
     subType: "can",
     color: "#D84315",
-    kcalPer100g: 165,
     unitWeights: {
       opak: 150,
     },
+    kcalPer100g: 165,
     nutrientsPer100g: [12, 8, 12],
   },
 
@@ -248,11 +249,24 @@ export const iFSH: Record<IngId, IngredientItem> = {
     type: "fsh",
     subType: "can",
     color: "#CFD8DC",
-    kcalPer100g: 120,
     unitWeights: {
       opak: 150,
     },
+    kcalPer100g: 120,
     nutrientsPer100g: [13, 2, 10],
+  },
+
+  pickled_herring: {
+    name: "Śledzie w occie",
+    type: "fsh",
+    subType: "can",
+    color: "#90A4AE",
+    unitWeights: {
+      szt: 40,
+      opak: 500,
+    },
+    kcalPer100g: 170,
+    nutrientsPer100g: [11, 2, 15],
   },
 
   mackerel_in_tomato_sauce: {
@@ -260,10 +274,10 @@ export const iFSH: Record<IngId, IngredientItem> = {
     type: "fsh",
     subType: "can",
     color: "#D84315",
-    kcalPer100g: 180,
     unitWeights: {
       opak: 175,
     },
+    kcalPer100g: 180,
     nutrientsPer100g: [12, 5.1, 13],
     verified: true,
   },
@@ -273,52 +287,24 @@ export const iFSH: Record<IngId, IngredientItem> = {
     type: "fsh",
     subType: "can",
     color: "#8C6F55",
-    kcalPer100g: 210,
     unitWeights: {
       szt: 3,
     },
+    kcalPer100g: 210,
     nutrientsPer100g: [10, 0, 29],
   },
 
-  pickled_herring: {
-    name: "Śledzie w occie",
-    type: "fsh",
-    subType: "can",
-    color: "#90A4AE",
-    kcalPer100g: 170,
-    unitWeights: {
-      szt: 40,
-      opak: 500,
-    },
-    nutrientsPer100g: [11, 2, 15],
-  },
-
-  //// SEAFOOD ////
-
-  squid_frozen_ready: {
-    name: "Panierowane krążki kalmarowe",
-    type: "fsh",
-    subType: "sea",
-    color: "#E09A66",
-    kcalPer100g: 225,
-    unitWeights: {
-      opak: 500,
-    },
-    nutrientsPer100g: [9.7, 28, 5.8],
-    price: 32,
-    verified: true,
-  },
-
+  //// 3. OWOCE MORZA ////
   shrimp: {
     name: "Krewetki",
     type: "fsh",
     subType: "sea",
     color: "#F6A58A",
-    kcalPer100g: 85,
     unitWeights: {
       szt: 15,
       opak: 250,
     },
+    kcalPer100g: 85,
     nutrientsPer100g: [1.1, 0, 21],
     price: 110,
     verified: true,
@@ -329,11 +315,11 @@ export const iFSH: Record<IngId, IngredientItem> = {
     type: "fsh",
     subType: "sea",
     color: "#E58B72",
-    kcalPer100g: 136,
     unitWeights: {
       szt: 15,
       opak: 350,
     },
+    kcalPer100g: 136,
     nutrientsPer100g: [4.9, 15.3, 8.3],
     price: 22.8,
     verified: true,
@@ -350,16 +336,30 @@ export const iFSH: Record<IngId, IngredientItem> = {
     verified: true,
   },
 
+  squid_frozen_ready: {
+    name: "Panierowane krążki kalmarowe",
+    type: "fsh",
+    subType: "sea",
+    color: "#E09A66",
+    unitWeights: {
+      opak: 500,
+    },
+    kcalPer100g: 225,
+    nutrientsPer100g: [9.7, 28, 5.8],
+    price: 32,
+    verified: true,
+  },
+
   frozen_octopus: {
     name: "Ośmiornica mrożona",
     type: "fsh",
     subType: "sea",
     color: "#4A148C",
-    kcalPer100g: 82,
     unitWeights: {
       opak: 500,
       szt: 300,
     },
+    kcalPer100g: 82,
     nutrientsPer100g: [1.4, 2, 15],
   },
 

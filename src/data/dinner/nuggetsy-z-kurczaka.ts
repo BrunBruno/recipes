@@ -1,3 +1,4 @@
+import { dinnerSides } from "../../dinnerSides";
 import { iFAT } from "../../ingredients/ingFat";
 import { iGRN } from "../../ingredients/ingGrain";
 import { iMET } from "../../ingredients/ingMeat";
@@ -6,22 +7,30 @@ import { iSPC } from "../../ingredients/ingSpice";
 import type { Recipe } from "../../types";
 import { fryingFat } from "../../utils";
 
+const portions = 4;
 const nuggetsyZKurczaka: Recipe = {
   name: "Nuggetsy z Kurczaka",
   type: "dinner",
-  images: [""],
+  images: ["nuggetsy-z-kurczaka", "nuggetsy-z-kurczaka-2"],
   time: 30,
-  portions: 3,
-  taste: null,
-  difficulty: null,
+  portions: portions,
+  taste: 4,
+  difficulty: 1,
   ingredients: [
     {
       title: "Kurczak",
       items: [
-        { ing: iMET.chicken_breast, amount: 400, kw: true },
+        { ing: iMET.chicken_breast, amount: 600, kw: true },
         { ing: iGRN.flour, amount: 50 },
         { ing: iMET.egg, amount: 2, unit: "szt" },
-        { ing: iGRN.breadcrumbs, amount: 100 },
+        {
+          type: "choice",
+          options: [
+            { ing: iGRN.breadcrumbs_corn, amount: 100 },
+            { ing: iGRN.breadcrumbs, amount: 100 },
+          ],
+          selected: 0,
+        },
         ...fryingFat(iFAT.oil, 500, "g", 0.2),
         { ing: iSPC.sweet_paprika },
         { ing: iSPC.black_pepper },
@@ -29,6 +38,14 @@ const nuggetsyZKurczaka: Recipe = {
       ],
     },
   ],
+  extrasMain: {
+    options: [dinnerSides("oven-fries", portions)],
+    selected: 0,
+  },
+  extrasVeg: {
+    options: [dinnerSides("coleslaw-ready", portions)],
+    selected: 0,
+  },
   steps: [
     {
       title: "",
@@ -45,7 +62,7 @@ const nuggetsyZKurczaka: Recipe = {
     },
   ],
 
-  keyWords: [],
+  keyWords: ["kurczak", "mięso"],
 };
 
 export default nuggetsyZKurczaka;

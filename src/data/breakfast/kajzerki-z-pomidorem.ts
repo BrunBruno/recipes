@@ -8,7 +8,7 @@ import type { Recipe } from "../../types";
 const kajzerkiZPomidorem: Recipe = {
   name: "Kajzerki z Pomidorem",
   type: "breakfast",
-  images: ["kajzerki-z-pomidorem"],
+  images: ["kajzerki-z-pomidorem", "kajzerki-z-pomidorem-2"],
   time: 5,
   portions: 1,
   taste: 4,

@@ -10,7 +10,7 @@ const chicker: Recipe = {
   name: "Chickery",
   type: "snack",
   country: "USA",
-  images: ["chickery", "chickery-2"],
+  images: ["chickery", "chickery-2", "chickery-3"],
   time: 25,
   portions: 2,
   taste: 4,

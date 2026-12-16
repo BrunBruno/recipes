@@ -1,68 +1,77 @@
 import type { IngredientItem } from "../types";
 
 type IngId =
-  //// DAIRY ////
+  //// 1. MLEKO ////
   | "milk"
+  | "skim_milk" // milk_skim
+  | "whole_milk" // milk_whole
+  | "condensed_milk" // milk_condensed
+  | "powdered_milk" // milk_powdered
+
+  //// 2. NAPOJE MLECZNE, JOGURTY I SKYRY ////
   | "buttermilk"
-  | "condensed_milk"
-  | "skim_milk"
-  | "whole_milk"
-  | "powdered_milk"
-  | "yogurt_natural"
-  | "greek_yogurt"
-  | "strawberry_yogurt"
-  | "vanilla_skyr"
-  | "strawberry_skyr"
-  | "drinkable_skyr_strawberry_and_kiwi"
-  | "drinkable_skyr_blueberry"
-  | "drinkable_skyr_vanilla"
-  | "drinkable_skyr_mango"
-  | "drinkable_skyr_cherry"
   | "kefir"
+  | "yogurt_natural"
+  | "greek_yogurt" // yogurt_greek
+  | "strawberry_yogurt" // yogurt_strawberry
+  | "vanilla_skyr" // skyr_vanilla
+  | "strawberry_skyr" // skyr_strawberry
+  | "drinkable_skyr_strawberry_and_kiwi" // skyr_drinkable_strawberry_kiwi
+  | "drinkable_skyr_blueberry" // skyr_drinkable_blueberry
+  | "drinkable_skyr_vanilla" // skyr_drinkable_vanilla
+  | "drinkable_skyr_mango" // skyr_drinkable_mango
+  | "drinkable_skyr_cherry" // skyr_drinkable_cherry
+
+  //// 3. ŚMIETANY I ŚMIETANKI ////
   | "cream_12"
   | "cream_18"
   | "cream_30"
   | "cream_36"
-  | "sour_cream"
-  | "whipped_cream"
-  | "quark"
+  | "sour_cream" // cream_sour
+  | "whipped_cream" // cream_whipped
 
-  //// CHEESE ////
-  | "cottage_cheese"
-  | "ricotta"
-  | "cream_cheese"
-  | "cream_cheese_horseradish"
-  | "mascarpone"
-  | "mozzarella"
-  | "mozzarella_mini"
-  | "yellow_mozzarella"
-  | "burrata"
-  | "feta"
-  | "salad_cheese"
-  | "camembert"
-  | "halloumi"
-  | "blue_cheese"
-  | "yellow_cheese"
-  | "gouda_cheese"
-  | "edam_cheese"
-  | "tylzycki_cheese"
-  | "lilliputian_cheese"
-  | "royal_cheese"
-  | "parmigiano_reggiano"
-  | "parmesan"
-  | "cheddar_cheese"
-  | "hard_cheese"
-  | "oscypek"
+  //// 4. TWAROGI I SERKI ŚMIETANKOWE ////
+  | "quark" // cheese_quark
+  | "cottage_cheese" // cheese_cottage
+  | "ricotta" // cheese_ricotta
+  | "cream_cheese" // cheese_cream
+  | "cream_cheese_horseradish" // cheese_cream_horseradish
+  | "mascarpone" // cheese_mascarpone
 
-  //// PLANT BASED ////
+  //// 5. SERY ŚWIEŻE, SAŁATKOWE I PLEŚNIOWE ////
+  | "mozzarella" // cheese_mozzarella
+  | "mozzarella_mini" // cheese_mozzarella_mini
+  | "yellow_mozzarella" // cheese_mozzarella_yellow
+  | "burrata" // cheese_burrata
+  | "feta" // cheese_feta
+  | "salad_cheese" // cheese_salad
+  | "halloumi" // cheese_halloumi
+  | "camembert" // cheese_camembert
+  | "blue_cheese" // cheese_blue
+  | "oscypek" // cheese_oscypek
+
+  //// 6. SERY ŻÓŁTE I TWARDE ////
+  | "yellow_cheese" // cheese_yellow
+  | "gouda_cheese" // cheese_gouda
+  | "edam_cheese" // cheese_edam
+  | "tylzycki_cheese" // cheese_tylzycki
+  | "lilliputian_cheese" // cheese_liliput
+  | "royal_cheese" // cheese_royal
+  | "cheddar_cheese" // cheese_cheddar
+  | "cheese_mimolette"
+  | "parmigiano_reggiano" // cheese_parmigiano_reggiano
+  | "parmesan" // cheese_parmesan
+  | "hard_cheese" // cheese_hard
+
+  //// 7. ROŚLINNE ////
   | "tofu";
 
 export const iDIR: Record<IngId, IngredientItem> = {
+  //// 1. MLEKO ////
   milk: {
     name: "Mleko",
     type: "dir",
     color: "#FAFAFA",
-    kcalPer100g: 60,
     unitWeights: {
       ml: 1,
       lzi: 5,
@@ -70,34 +79,9 @@ export const iDIR: Record<IngId, IngredientItem> = {
       szk: 250,
       opak: 1000,
     },
+    kcalPer100g: 60,
     nutrientsPer100g: [3.2, 4.7, 3.2],
     price: 2.5,
-    verified: true,
-  },
-
-  buttermilk: {
-    name: "Maślanka",
-    type: "dir",
-    color: "#F1F8E9",
-    kcalPer100g: 48,
-    unitWeights: {
-      szk: 250,
-      opak: 1000,
-    },
-    nutrientsPer100g: [1.5, 5, 3.5],
-    price: 4.7,
-  },
-
-  condensed_milk: {
-    name: "Mleko skondensowane",
-    type: "dir",
-    color: "#FFF3C4",
-    kcalPer100g: 134,
-    unitWeights: {
-      opak: 400,
-    },
-    nutrientsPer100g: [7.5, 9.4, 6.5],
-    price: 11.9,
     verified: true,
   },
 
@@ -105,11 +89,11 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Mleko odtłuszczone",
     type: "dir",
     color: "#FAFAFA",
-    kcalPer100g: 34,
     unitWeights: {
       ml: 1,
       szk: 250,
     },
+    kcalPer100g: 34,
     nutrientsPer100g: [0.1, 5, 3.4],
   },
 
@@ -117,39 +101,81 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Mleko pełne",
     type: "dir",
     color: "#FFFDF7",
-    kcalPer100g: 64,
     unitWeights: {
       ml: 1,
       szk: 250,
     },
+    kcalPer100g: 64,
     nutrientsPer100g: [3.6, 4.8, 3.3],
+  },
+
+  condensed_milk: {
+    name: "Mleko skondensowane",
+    type: "dir",
+    color: "#FFF3C4",
+    unitWeights: {
+      opak: 400,
+    },
+    kcalPer100g: 134,
+    nutrientsPer100g: [7.5, 9.4, 6.5],
+    price: 11.9,
+    verified: true,
   },
 
   powdered_milk: {
     name: "Mleko w proszku",
     type: "dir",
     color: "#F4F1DA",
-    kcalPer100g: 496,
     unitWeights: {
       lz: 8,
       szk: 100,
     },
+    kcalPer100g: 496,
     nutrientsPer100g: [27, 38, 26],
+  },
+
+  //// 2. NAPOJE MLECZNE, JOGURTY I SKYRY ////
+  buttermilk: {
+    name: "Maślanka",
+    type: "dir",
+    color: "#F1F8E9",
+    unitWeights: {
+      szk: 250,
+      opak: 1000,
+    },
+    kcalPer100g: 48,
+    nutrientsPer100g: [1.5, 5, 3.5],
+    price: 4.7,
+  },
+
+  kefir: {
+    name: "Kefir",
+    type: "dir",
+    color: "#F0F4C3",
+    unitWeights: {
+      ml: 1,
+      szk: 250,
+      lz: 15,
+      opak: 400,
+    },
+    kcalPer100g: 46,
+    nutrientsPer100g: [1.5, 4.6, 3.6],
+    verified: true,
   },
 
   yogurt_natural: {
     name: "Jogurt naturalny",
     type: "dir",
     color: "#F5F5F5",
-    kcalPer100g: 67,
     unitWeights: {
       ml: 1,
       opak: 180,
       lz: 25,
       lzi: 12,
     },
+    kcalPer100g: 67,
     nutrientsPer100g: [3.1, 4, 4.8],
-    price: 12,
+    price: 12.2,
     verified: true,
   },
 
@@ -157,10 +183,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Jogurt grecki",
     type: "dir",
     color: "#EEEEEE",
-    kcalPer100g: 97,
     unitWeights: {
       lz: 20,
     },
+    kcalPer100g: 97,
     nutrientsPer100g: [5, 3.6, 9],
   },
 
@@ -168,26 +194,13 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Jogurt truskawkowy",
     type: "dir",
     color: "#F8BBD0",
-    kcalPer100g: 88,
     unitWeights: {
       opak: 150,
       szk: 250,
     },
+    kcalPer100g: 88,
     nutrientsPer100g: [2.8, 12.6, 3.1],
     price: 6.6,
-    verified: true,
-  },
-
-  strawberry_skyr: {
-    name: "Skyr truskawkowy",
-    type: "dir",
-    color: "#F8BBD0",
-    kcalPer100g: 78,
-    unitWeights: {
-      opak: 150,
-    },
-    nutrientsPer100g: [0, 11, 9.6],
-    price: 24.6,
     verified: true,
   },
 
@@ -195,12 +208,25 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Skyr waniliowy",
     type: "dir",
     color: "#F0F4C3",
-    kcalPer100g: 82,
     unitWeights: {
       opak: 150,
       szt: 150,
     },
+    kcalPer100g: 82,
     nutrientsPer100g: [0, 10, 9.6],
+    price: 24.6,
+    verified: true,
+  },
+
+  strawberry_skyr: {
+    name: "Skyr truskawkowy",
+    type: "dir",
+    color: "#F8BBD0",
+    unitWeights: {
+      opak: 150,
+    },
+    kcalPer100g: 78,
+    nutrientsPer100g: [0, 11, 9.6],
     price: 24.6,
     verified: true,
   },
@@ -209,10 +235,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Skyr pitny truskawka i kiwi",
     type: "dir",
     color: "#F8BBD0",
-    kcalPer100g: 70,
     unitWeights: {
       opak: 350,
     },
+    kcalPer100g: 70,
     nutrientsPer100g: [1.1, 9, 6.5],
     price: 17,
     verified: true,
@@ -222,10 +248,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Skyr pitny borówkowy",
     type: "dir",
     color: "#9FA8DA",
-    kcalPer100g: 73,
     unitWeights: {
       opak: 350,
     },
+    kcalPer100g: 73,
     nutrientsPer100g: [1.5, 8.4, 6.5],
     price: 17,
     verified: true,
@@ -235,10 +261,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Skyr pitny waniliowy",
     type: "dir",
     color: "#FFF8DC",
-    kcalPer100g: 78,
     unitWeights: {
       opak: 350,
     },
+    kcalPer100g: 78,
     nutrientsPer100g: [1.5, 9.5, 6.5],
     price: 17,
     verified: true,
@@ -248,10 +274,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Skyr pitny mango",
     type: "dir",
     color: "#FFD54F",
-    kcalPer100g: 77,
     unitWeights: {
       opak: 350,
     },
+    kcalPer100g: 77,
     nutrientsPer100g: [1.5, 9, 6.5],
     price: 17,
     verified: true,
@@ -261,39 +287,25 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Skyr pitny wiśniowy",
     type: "dir",
     color: "#F8BBD0",
-    kcalPer100g: 80,
     unitWeights: {
       opak: 350,
     },
+    kcalPer100g: 80,
     nutrientsPer100g: [1.1, 10, 6.5],
     price: 17,
     verified: true,
   },
 
-  kefir: {
-    name: "Kefir",
-    type: "dir",
-    color: "#F0F4C3",
-    kcalPer100g: 46,
-    unitWeights: {
-      ml: 1,
-      szk: 250,
-      lz: 15,
-      opak: 400,
-    },
-    nutrientsPer100g: [1.5, 4.6, 3.6],
-    verified: true,
-  },
-
+  //// 3. ŚMIETANY I ŚMIETANKI ////
   cream_12: {
     name: "Śmietana 12%",
     type: "dir",
     color: "#FFFDE7",
-    kcalPer100g: 136,
     unitWeights: {
       ml: 1,
       lz: 15,
     },
+    kcalPer100g: 136,
     nutrientsPer100g: [12, 4, 3],
   },
 
@@ -301,11 +313,11 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Śmietana 18%",
     type: "dir",
     color: "#FFFDE7",
-    kcalPer100g: 188,
     unitWeights: {
       ml: 1,
       lz: 15,
     },
+    kcalPer100g: 188,
     nutrientsPer100g: [18, 3.8, 2.6],
     price: 11.5,
     verified: true,
@@ -315,13 +327,13 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Śmietanka 30%",
     type: "dir",
     color: "#FFFDE7",
-    kcalPer100g: 293,
     unitWeights: {
       ml: 1,
       lzi: 5,
       lz: 15,
       opak: 200,
     },
+    kcalPer100g: 293,
     nutrientsPer100g: [30, 3.4, 2.3],
     price: 24,
     verified: true,
@@ -331,11 +343,11 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Śmietanka 36%",
     type: "dir",
     color: "#FFFDE7",
-    kcalPer100g: 344,
     unitWeights: {
       ml: 1,
       lz: 15,
     },
+    kcalPer100g: 344,
     nutrientsPer100g: [36, 3, 2],
   },
 
@@ -343,10 +355,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Kwaśna śmietana",
     type: "dir",
     color: "#FFFDE7",
-    kcalPer100g: 206,
     unitWeights: {
       lz: 12,
     },
+    kcalPer100g: 206,
     nutrientsPer100g: [20, 3.5, 2.5],
   },
 
@@ -354,26 +366,25 @@ export const iDIR: Record<IngId, IngredientItem> = {
     name: "Bita śmietana",
     type: "dir",
     color: "#FFF8F0",
-    kcalPer100g: 340,
     unitWeights: {
       lz: 15,
       szk: 120,
     },
+    kcalPer100g: 340,
     nutrientsPer100g: [30, 3, 2],
     price: 28.6,
   },
 
-  //// ChEESE ////
-
+  //// 4. TWAROGI I SERKI ŚMIETANKOWE ////
   quark: {
     name: "Twaróg",
     type: "dir",
     subType: "che",
     color: "#F5F5F5",
-    kcalPer100g: 133,
     unitWeights: {
       opak: 250,
     },
+    kcalPer100g: 133,
     nutrientsPer100g: [4.5, 3.3, 18],
   },
 
@@ -382,10 +393,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#F8F8F8",
-    kcalPer100g: 98,
     unitWeights: {
       opak: 200,
     },
+    kcalPer100g: 98,
     nutrientsPer100g: [4, 3, 11],
   },
 
@@ -394,10 +405,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFFDF7",
-    kcalPer100g: 174,
     unitWeights: {
       lz: 15,
     },
+    kcalPer100g: 174,
     nutrientsPer100g: [11, 3, 13],
   },
 
@@ -406,10 +417,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#F5F5F0",
-    kcalPer100g: 240,
     unitWeights: {
       opak: 150,
     },
+    kcalPer100g: 240,
     nutrientsPer100g: [22, 3.2, 7.2],
     price: 27.4,
     verified: true,
@@ -420,10 +431,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#E0E0E0",
-    kcalPer100g: 240,
     unitWeights: {
       opak: 200,
     },
+    kcalPer100g: 240,
     nutrientsPer100g: [10, 3, 7],
   },
 
@@ -432,24 +443,25 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFF8E7",
-    kcalPer100g: 396,
     unitWeights: {
       opak: 250,
     },
+    kcalPer100g: 396,
     nutrientsPer100g: [40, 4.5, 4.5],
     price: 28,
     verified: true,
   },
 
+  //// 5. SERY ŚWIEŻE, SAŁATKOWE I PLEŚNIOWE ////
   mozzarella: {
     name: "Mozzarella",
     type: "dir",
     subType: "che",
     color: "#FDFDFD",
-    kcalPer100g: 220,
     unitWeights: {
       opak: 125,
     },
+    kcalPer100g: 220,
     nutrientsPer100g: [16, 2, 17],
     price: 24,
     verified: true,
@@ -460,10 +472,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FDFDFD",
-    kcalPer100g: 220,
     unitWeights: {
       opak: 125,
     },
+    kcalPer100g: 220,
     nutrientsPer100g: [16, 2, 17],
     price: 34.5,
   },
@@ -473,10 +485,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#F4D03F",
-    kcalPer100g: 297,
     unitWeights: {
       opak: 300,
     },
+    kcalPer100g: 297,
     nutrientsPer100g: [22, 0, 24],
     price: 28,
     verified: true,
@@ -487,10 +499,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFFDF8",
-    kcalPer100g: 300,
     unitWeights: {
       szt: 125,
     },
+    kcalPer100g: 300,
     nutrientsPer100g: [25, 2, 12],
   },
 
@@ -499,10 +511,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFFDFC",
-    kcalPer100g: 287,
     unitWeights: {
       kst: 200,
     },
+    kcalPer100g: 287,
     nutrientsPer100g: [24, 0.2, 17.6],
     price: 54,
     verified: true,
@@ -511,27 +523,15 @@ export const iDIR: Record<IngId, IngredientItem> = {
   salad_cheese: {
     name: "Ser sałatkowy",
     type: "dir",
+    subType: "che",
     color: "#FFF9C4",
-    kcalPer100g: 260,
     unitWeights: {
       opak: 200,
       kst: 100,
     },
+    kcalPer100g: 260,
     nutrientsPer100g: [21, 4, 14],
     price: 32,
-  },
-
-  camembert: {
-    name: "Camembert",
-    type: "dir",
-    subType: "che",
-    color: "#F5E6A8",
-    kcalPer100g: 300,
-    unitWeights: {
-      szt: 120,
-      plas: 30,
-    },
-    nutrientsPer100g: [24, 0.5, 20],
   },
 
   halloumi: {
@@ -539,13 +539,26 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFF7D6",
-    kcalPer100g: 321,
     unitWeights: {
       plas: 30,
       opak: 225,
     },
+    kcalPer100g: 321,
     nutrientsPer100g: [25, 2, 22],
     price: 52.4,
+  },
+
+  camembert: {
+    name: "Camembert",
+    type: "dir",
+    subType: "che",
+    color: "#F5E6A8",
+    unitWeights: {
+      szt: 120,
+      plas: 30,
+    },
+    kcalPer100g: 300,
+    nutrientsPer100g: [24, 0.5, 20],
   },
 
   blue_cheese: {
@@ -553,23 +566,37 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#D9D0B8",
-    kcalPer100g: 350,
     unitWeights: {},
+    kcalPer100g: 350,
     nutrientsPer100g: [29, 2, 21],
   },
 
+  oscypek: {
+    name: "Oscypek",
+    type: "dir",
+    subType: "che",
+    color: "#E8C76A",
+    unitWeights: {
+      szt: 600,
+      plas: 25,
+    },
+    kcalPer100g: 386,
+    nutrientsPer100g: [32, 2, 24],
+  },
+
+  //// 6. SERY ŻÓŁTE I TWARDE ////
   yellow_cheese: {
     name: "Ser żółty",
     group: "yellow_cheese",
     type: "dir",
     subType: "che",
     color: "#FFCA28",
-    kcalPer100g: 338,
     unitWeights: {
       plas: 20,
       kst: 250,
       opak: 300,
     },
+    kcalPer100g: 338,
     nutrientsPer100g: [26, 1.1, 25],
     price: 30,
     verified: true,
@@ -581,12 +608,12 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFB300",
-    kcalPer100g: 338,
     unitWeights: {
       plas: 20,
       kst: 250,
       opak: 300,
     },
+    kcalPer100g: 338,
     nutrientsPer100g: [26, 1.1, 25],
     price: 30,
     verified: true,
@@ -598,12 +625,12 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFD54F",
-    kcalPer100g: 347,
     unitWeights: {
       plas: 20,
       kst: 250,
       opak: 500,
     },
+    kcalPer100g: 347,
     nutrientsPer100g: [27, 0, 26],
     price: 32,
     verified: true,
@@ -615,11 +642,11 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFE8A3",
-    kcalPer100g: 350,
     unitWeights: {
       plas: 20,
       opak: 150,
     },
+    kcalPer100g: 350,
     nutrientsPer100g: [28, 1, 25],
     price: 33.3,
   },
@@ -629,11 +656,11 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFD95A",
-    kcalPer100g: 343,
     unitWeights: {
       opak: 350,
       plas: 90,
     },
+    kcalPer100g: 343,
     nutrientsPer100g: [27, 0, 25],
   },
 
@@ -642,11 +669,11 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#F3D77A",
-    kcalPer100g: 352,
     unitWeights: {
       opak: 135,
       plas: 20,
     },
+    kcalPer100g: 352,
     nutrientsPer100g: [27, 1.2, 26],
     verified: true,
   },
@@ -656,13 +683,28 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#FFD35A",
-    kcalPer100g: 392,
     unitWeights: {
       plas: 20,
     },
+    kcalPer100g: 392,
     nutrientsPer100g: [32, 0, 26],
     price: 36,
     verified: true,
+  },
+
+  cheese_mimolette: {
+    name: "Ser Mimolette",
+    group: "yellow_cheese",
+    type: "dir",
+    subType: "che",
+    color: "#FF8F00",
+    unitWeights: {
+      plas: 20,
+      opak: 150,
+    },
+    kcalPer100g: 345,
+    nutrientsPer100g: [27, 0, 26],
+    price: 55.9,
   },
 
   parmigiano_reggiano: {
@@ -671,10 +713,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#F9A825",
-    kcalPer100g: 402,
     unitWeights: {
       plas: 10,
     },
+    kcalPer100g: 402,
     nutrientsPer100g: [30, 0, 32],
   },
 
@@ -684,10 +726,10 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#F9E79F",
-    kcalPer100g: 431,
     unitWeights: {
       lz: 10,
     },
+    kcalPer100g: 431,
     nutrientsPer100g: [29, 4, 36],
     price: 53,
   },
@@ -698,28 +740,16 @@ export const iDIR: Record<IngId, IngredientItem> = {
     type: "dir",
     subType: "che",
     color: "#F5D77A",
-    kcalPer100g: 380,
     unitWeights: {
       opak: 200,
     },
+    kcalPer100g: 380,
     nutrientsPer100g: [29, 0, 32],
     price: 53,
     verified: true,
   },
 
-  oscypek: {
-    name: "Oscypek",
-    type: "dir",
-    subType: "che",
-    color: "#E8C76A",
-    kcalPer100g: 386,
-    unitWeights: {
-      szt: 600,
-      plas: 25,
-    },
-    nutrientsPer100g: [32, 2, 24],
-  },
-
+  //// 7. ROŚLINNE ////
   tofu: {
     name: "Tofu",
     type: "dir",

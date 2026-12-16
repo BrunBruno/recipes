@@ -11,11 +11,11 @@ const zapiekankiDomowe: Recipe = {
   name: "Zapiekanki Domowe",
   type: "snack",
   country: "POL",
-  images: [""],
+  images: ["zapiekani-domowe"],
   time: 30,
   portions: 2,
-  taste: null,
-  difficulty: null,
+  taste: 4,
+  difficulty: 1,
   ingredients: [
     {
       title: "Zapiekanki",
@@ -57,7 +57,7 @@ const zapiekankiDomowe: Recipe = {
     },
   ],
 
-  keyWords: [],
+  keyWords: ["pieczone", "pieczywo", "mięso", "ser", "szynka"],
 };
 
 export default zapiekankiDomowe;

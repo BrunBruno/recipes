@@ -15,11 +15,11 @@ const chimichangi: Recipe = {
   name: "Chimichangi",
   type: "snack",
   country: "MEX",
-  images: [""],
+  images: ["chimichangi", "chimichangi-2"],
   time: 45,
   portions: portions,
-  taste: null,
-  difficulty: null,
+  taste: 2,
+  difficulty: 3,
   ingredients: [
     {
       title: "Chimichangi",

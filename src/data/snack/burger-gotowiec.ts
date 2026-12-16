@@ -10,8 +10,7 @@ import type { Recipe } from "../../types";
 const gotowyBurger: Recipe = {
   name: "Burger Gotowiec",
   type: "snack",
-  // images: ["burger-gotowiec"],
-  images: [""],
+  images: ["burger-gotowiec", "burger-gotowiec-2"],
   time: 30,
   portions: 2,
   taste: 3,
@@ -35,6 +34,7 @@ const gotowyBurger: Recipe = {
         { ing: iVEG.tomato, amount: 0.5, unit: "szt" },
         { ing: iVEG.onion, amount: 0.5, unit: "szt" },
         { ing: iJAR.pickled_cucumber, amount: 1, unit: "szt" },
+        { ing: iJAR.sauerkraut, amount: 50 },
       ],
     },
     {

@@ -15,6 +15,7 @@ const gulaszPoWegierskuFix: Recipe = {
     "gulasz-po-wegiersku-fix",
     "gulasz-po-wegiersku-fix-2",
     "gulasz-po-wegiersku-fix-3",
+    "gulasz-po-wegiersku-fix-4",
   ],
   time: 90,
   portions: portions,

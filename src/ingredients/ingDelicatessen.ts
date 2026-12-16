@@ -26,15 +26,14 @@ type IngId =
 
 export const iDLS: Record<IngId, IngredientItem> = {
   //// 1. KLUSKI BEZ NADZIENIA ////
-
   dumplings_kopytka: {
     name: "Kopytka",
     type: "dls",
     color: "#EED9B7",
-    kcalPer100g: 148,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 148,
     nutrientsPer100g: [1.2, 30, 3],
     price: 11,
     verified: true,
@@ -52,10 +51,10 @@ export const iDLS: Record<IngId, IngredientItem> = {
     name: "Kluski śląskie",
     type: "dls",
     color: "#F0E0B0",
-    kcalPer100g: 119,
     unitWeights: {
       szt: 30,
     },
+    kcalPer100g: 119,
     nutrientsPer100g: [0.7, 30, 2],
     price: 9.3,
     verified: true,
@@ -65,27 +64,26 @@ export const iDLS: Record<IngId, IngredientItem> = {
     name: "Kluski na parze",
     type: "dls",
     color: "#F5E6C8",
-    kcalPer100g: 253,
     unitWeights: {
       szt: 80,
       opak: 400,
     },
+    kcalPer100g: 253,
     nutrientsPer100g: [2.8, 48.9, 7.1],
     price: 8.7,
     verified: true,
   },
 
-  //// 2. KLUSKI NADZIEWANE I PIEROŻKI ŚWIATA ////
-
+  //// 2. KLUSKI I PIEROŻKI ŚWIATA ////
   dumplings_potato_meat: {
     name: "Pyzy mięsne",
     type: "dls",
     subType: "fro",
     color: "#D8C2A5",
-    kcalPer100g: 185,
     unitWeights: {
       szt: 60,
     },
+    kcalPer100g: 185,
     nutrientsPer100g: [5.5, 28, 6],
     price: 7.5,
   },
@@ -95,11 +93,11 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#D6B27A",
-    kcalPer100g: 230,
-    nutrientsPer100g: [7.0, 35.0, 8.0],
     unitWeights: {
       opak: 450,
     },
+    kcalPer100g: 230,
+    nutrientsPer100g: [7.0, 35.0, 8.0],
   },
 
   dumplings_pelmeni: {
@@ -107,10 +105,10 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#E8D5BD",
-    kcalPer100g: 250,
     unitWeights: {
       opak: 450,
     },
+    kcalPer100g: 250,
     nutrientsPer100g: [10, 30, 10],
     price: 23.2,
   },
@@ -120,11 +118,11 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#D9B77A",
-    kcalPer100g: 220,
-    nutrientsPer100g: [6.0, 31.0, 8.0],
     unitWeights: {
       opak: 250,
     },
+    kcalPer100g: 220,
+    nutrientsPer100g: [6.0, 31.0, 8.0],
   },
 
   dumplings_asian: {
@@ -132,26 +130,12 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#E6C9A8",
-    kcalPer100g: 220,
     unitWeights: {
       opak: 400,
     },
+    kcalPer100g: 220,
     nutrientsPer100g: [8, 30, 8],
     price: 71.4,
-  },
-
-  tortellini_meat: {
-    name: "Tortellini z mięsem",
-    type: "dls",
-    subType: "fro",
-    color: "#D9A15B",
-    kcalPer100g: 213,
-    unitWeights: {
-      opak: 400,
-    },
-    nutrientsPer100g: [5.6, 31.3, 8.1],
-    price: 20,
-    verified: true,
   },
 
   dumplings_pierogi_meat: {
@@ -159,10 +143,10 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#E8D0B8",
-    kcalPer100g: 235,
     unitWeights: {
       szt: 25,
     },
+    kcalPer100g: 235,
     nutrientsPer100g: [9.9, 26.5, 9.3],
     price: 18.7,
     verified: true,
@@ -173,11 +157,11 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#E5D2B8",
-    kcalPer100g: 177,
-    nutrientsPer100g: [5.2, 25.6, 5.9],
     unitWeights: {
       szt: 25,
     },
+    kcalPer100g: 177,
+    nutrientsPer100g: [5.2, 25.6, 5.9],
     price: 18.7,
     verified: true,
   },
@@ -187,11 +171,11 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#C2D4A8",
-    kcalPer100g: 185,
-    nutrientsPer100g: [5.5, 26, 6],
     unitWeights: {
       szt: 25,
     },
+    kcalPer100g: 185,
+    nutrientsPer100g: [5.5, 26, 6],
   },
 
   dumplings_pierogi_cheese: {
@@ -199,11 +183,11 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#F2E8D0",
-    kcalPer100g: 230,
-    nutrientsPer100g: [9, 28, 9],
     unitWeights: {
       szt: 25,
     },
+    kcalPer100g: 230,
+    nutrientsPer100g: [9, 28, 9],
   },
 
   dumplings_pierogi_strawberry: {
@@ -211,25 +195,38 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#E57373",
-    kcalPer100g: 183,
-    nutrientsPer100g: [0.2, 38, 4.5],
     unitWeights: {
       szt: 25,
     },
+    kcalPer100g: 183,
+    nutrientsPer100g: [0.2, 38, 4.5],
+    verified: true,
+  },
+
+  tortellini_meat: {
+    name: "Tortellini z mięsem",
+    type: "dls",
+    subType: "fro",
+    color: "#D9A15B",
+    unitWeights: {
+      opak: 400,
+    },
+    kcalPer100g: 213,
+    nutrientsPer100g: [5.6, 31.3, 8.1],
+    price: 20,
     verified: true,
   },
 
   //// 3. INNE GARMAŻERYJNE / PANIEROWANE ////
-
   croquettes_meat: {
     name: "Krokiety z mięsem",
     type: "dls",
     subType: "fro",
     color: "#C47A3C",
-    kcalPer100g: 233,
     unitWeights: {
       szt: 80,
     },
+    kcalPer100g: 233,
     nutrientsPer100g: [12, 19, 10],
     price: 18.2,
     verified: true,
@@ -240,8 +237,10 @@ export const iDLS: Record<IngId, IngredientItem> = {
     type: "dls",
     subType: "fro",
     color: "#D9A24A",
+    unitWeights: {
+      szt: 15,
+    },
     kcalPer100g: 320,
-    unitWeights: { szt: 15 },
     nutrientsPer100g: [16, 38, 5],
   },
 };

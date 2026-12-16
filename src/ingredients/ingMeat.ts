@@ -1,16 +1,16 @@
 import type { IngredientItem } from "../types";
 
 type IngId =
-  //// EGGS ////
+  //// 1. JAJA ////
   | "egg"
   | "egg_yolk"
   | "egg_white"
-  | "eggs_quail"
-  | "eggs_duck"
-  | "eggs_guinea_fowl"
-  | "eggs_goose"
+  | "eggs_quail" // egg_quail
+  | "eggs_duck" // egg_duck
+  | "eggs_guinea_fowl" // egg_guinea_fowl
+  | "eggs_goose" // egg_goose
 
-  //// CHICKEN ////
+  //// 2. DRÓB - KURCZAK ////
   | "chicken_breast"
   | "chicken_tenderloin"
   | "chicken_quarters"
@@ -21,24 +21,24 @@ type IngId =
   | "chicken_ground"
   | "chicken_liver"
 
-  //// TURKEY ////
+  //// 3. DRÓB - INDYK ////
   | "turkey_breast"
   | "turkey_wing"
   | "turkey_neck"
   | "turkey_soup_portion"
 
-  //// PORK ////
+  //// 4. WIEPRZOWINA ////
   | "pork_loin"
   | "pork_neck"
   | "pork_ham"
-  | "pork_ground"
-  | "pork_stew"
   | "pork_tenderloin"
-  | "pork_ribs"
   | "pork_shoulder"
+  | "pork_stew"
+  | "pork_ribs"
+  | "pork_ground"
   | "pork_ground_with_beef"
 
-  //// BEEF ////
+  //// 5. WOŁOWINA I JAGNIĘCINA ////
   | "beef_stew"
   | "beef_ground"
   | "beef_steak"
@@ -47,59 +47,153 @@ type IngId =
   | "beef_shoulder"
   | "beef_shank"
   | "beef_soup_cut"
-
-  //// MUTTON ////
   | "mutton"
 
-  //// PROCESSED ////
-  | "mortadella"
+  //// 6. WĘDLINY, SZYNKI I BOCZKI ////
   | "ham_slices"
   | "ham_cooked"
-  | "polendwica"
-  | "chicken_ham"
-  | "turkey_ham"
-  | "smoked_ham"
+  | "polendwica" // ham_loin
+  | "chicken_ham" // ham_chicken
+  | "turkey_ham" // ham_turkey
+  | "smoked_ham" // ham_smoked
   | "ham_canned"
+  | "mortadella"
   | "salami"
-  | "mini_salami"
-  | "bacon_slices"
-  | "bacon_block"
-  | "smoked_bacon"
-  | "brewed_bacon"
-  | "sausage"
-  | "smoked_sausage"
-  | "white_sausage"
-  | "white_sausages"
+  | "mini_salami" // salami_mini
   | "pepperoni"
   | "chorizo"
-  | "sausages"
+  | "bacon_slices"
+  | "bacon_block"
+  | "smoked_bacon" // bacon_smoked
+  | "brewed_bacon" // bacon_brewed
+
+  //// 7. KIEŁBASY, PARÓWKI I PASZTETY ////
+  | "sausage"
+  | "smoked_sausage" // sausage_smoked
+  | "white_sausage" // sausage_white
+  | "white_sausages" // sausages_white
+  | "cooked_kabanos" // kabanos_cooked
+  | "sausages" // frankfurters_basic
   | "sausages_pork"
   | "sausages_chicken"
   | "sausages_berlinki"
   | "sausages_ham"
   | "serdelki"
   | "frankfurters"
-  | "cooked_kabanos"
   | "meat_spread"
   | "liver_sausage"
-  | "pork_knuckle_ready"
-  | "spicy_tenderloins"
-  | "spicy_wings"
+
+  //// 8. GOTOWE PRODUKTY MIĘSNE ////
+  | "chicken_breaded_fillets"
+  | "spicy_tenderloins" // chicken_spicy_tenderloins
+  | "spicy_wings" // chicken_spicy_wings
   | "chicken_nuggets"
-  | "rotisserie_chicken"
-  | "burger_patties";
+  | "rotisserie_chicken" // chicken_rotisserie
+  | "burger_patties"
+  | "pork_knuckle_ready";
 
 export const iMET: Record<IngId, IngredientItem> = {
+  //// 1. JAJA ////
+  egg: {
+    name: "Jajko",
+    type: "met",
+    subType: "egg",
+    color: "#FFEC99",
+    unitWeights: {
+      szt: 60,
+    },
+    kcalPer100g: 151,
+    nutrientsPer100g: [10.9, 0.9, 12.4],
+    price: 19.2,
+  },
+
+  egg_yolk: {
+    name: "Żółtko",
+    type: "met",
+    subType: "egg",
+    color: "#FBC02D",
+    unitWeights: {
+      szt: 17,
+    },
+    kcalPer100g: 322,
+    nutrientsPer100g: [16, 0.6, 16],
+  },
+
+  egg_white: {
+    name: "Białko",
+    type: "met",
+    subType: "egg",
+    color: "#FAFAFA",
+    unitWeights: {
+      szt: 43,
+    },
+    kcalPer100g: 52,
+    nutrientsPer100g: [0.2, 0.7, 10.9],
+  },
+
+  eggs_quail: {
+    name: "Jaja przepiórcze",
+    type: "met",
+    subType: "egg",
+    color: "#D7CCC8",
+    unitWeights: {
+      szt: 10,
+      opak: 180,
+    },
+    kcalPer100g: 158,
+    nutrientsPer100g: [11, 0.4, 13],
+  },
+
+  eggs_duck: {
+    name: "Jaja kacze",
+    type: "met",
+    subType: "egg",
+    color: "#EFEBE9",
+    unitWeights: {
+      szt: 70,
+      opak: 420,
+    },
+    kcalPer100g: 185,
+    nutrientsPer100g: [13.8, 0.8, 12.8],
+  },
+
+  eggs_guinea_fowl: {
+    name: "Jaja perlicze",
+    type: "met",
+    subType: "egg",
+    color: "#D7CCC8",
+    unitWeights: {
+      szt: 40,
+      opak: 400,
+    },
+    kcalPer100g: 160,
+    nutrientsPer100g: [12, 0.5, 13],
+  },
+
+  eggs_goose: {
+    name: "Jaja gęsie",
+    type: "met",
+    subType: "egg",
+    color: "#FAFAFA",
+    unitWeights: {
+      szt: 140,
+      opak: 700,
+    },
+    kcalPer100g: 185,
+    nutrientsPer100g: [13.5, 0.7, 13.9],
+  },
+
+  //// 2. DRÓB - KURCZAK ////
   chicken_breast: {
     name: "Pierś z kurczaka",
     type: "met",
     subType: "pou",
     color: "#F5D7B2",
-    kcalPer100g: 164,
     unitWeights: {
       opak: 400,
       szt: 200,
     },
+    kcalPer100g: 164,
     nutrientsPer100g: [1.5, 0, 23.1],
     price: 26,
   },
@@ -109,10 +203,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#F5D7B2",
-    kcalPer100g: 120,
     unitWeights: {
       opak: 400,
     },
+    kcalPer100g: 120,
     nutrientsPer100g: [1.2, 0, 22],
   },
 
@@ -121,11 +215,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#E8C4A2",
-    kcalPer100g: 190,
     unitWeights: {
       szt: 250,
       opak: 500,
     },
+    kcalPer100g: 190,
     nutrientsPer100g: [12, 0, 18],
     price: 9,
   },
@@ -135,10 +229,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#E0B89A",
-    kcalPer100g: 190,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 190,
     nutrientsPer100g: [12, 0, 18],
     price: 13,
   },
@@ -148,10 +242,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#D9A98F",
-    kcalPer100g: 215,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 215,
     nutrientsPer100g: [15, 0, 17],
     price: 14,
   },
@@ -161,10 +255,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#E6C2A6",
-    kcalPer100g: 165,
     unitWeights: {
       szt: 1200,
     },
+    kcalPer100g: 165,
     nutrientsPer100g: [9, 0, 20],
   },
 
@@ -173,10 +267,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#DDBBA0",
-    kcalPer100g: 190,
     unitWeights: {
       szt: 400,
     },
+    kcalPer100g: 190,
     nutrientsPer100g: [13, 0, 19],
     price: 7,
   },
@@ -186,10 +280,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#EED3C2",
-    kcalPer100g: 143,
     unitWeights: {
       opak: 400,
     },
+    kcalPer100g: 143,
     nutrientsPer100g: [8, 0, 17],
   },
 
@@ -198,24 +292,25 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#8D3B3B",
+    unitWeights: {
+      opak: 450,
+    },
     kcalPer100g: 119,
-    unitWeights: { opak: 450 },
     nutrientsPer100g: [4.8, 1.5, 17],
     price: 11.1,
   },
 
-  //////////////////////////////
-
+  //// 3. DRÓB - INDYK ////
   turkey_breast: {
     name: "Pierś z indyka",
     type: "met",
     subType: "pou",
     color: "#F2D6C9",
-    kcalPer100g: 135,
     unitWeights: {
       opak: 600,
       szt: 150,
     },
+    kcalPer100g: 135,
     nutrientsPer100g: [3, 0, 29],
   },
 
@@ -224,10 +319,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#E5C2B8",
-    kcalPer100g: 203,
     unitWeights: {
       szt: 300,
     },
+    kcalPer100g: 203,
     nutrientsPer100g: [14, 0, 27],
   },
 
@@ -236,10 +331,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#D4A6A0",
-    kcalPer100g: 170,
     unitWeights: {
       szt: 250,
     },
+    kcalPer100g: 170,
     nutrientsPer100g: [11, 0, 18],
   },
 
@@ -248,82 +343,24 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "pou",
     color: "#E0A080",
-    kcalPer100g: 145,
-    nutrientsPer100g: [9, 0, 16],
     unitWeights: {
       szt: 500,
     },
+    kcalPer100g: 145,
+    nutrientsPer100g: [9, 0, 16],
     price: 13,
   },
 
-  //////////////////////////////
-
-  spicy_tenderloins: {
-    name: "Pikantne polędwiczki",
-    type: "met",
-    subType: "pou",
-    color: "#F76707",
-    kcalPer100g: 162,
-    unitWeights: {
-      opak: 400,
-      szt: 60,
-    },
-    nutrientsPer100g: [6.5, 6.4, 19],
-    price: 37.5,
-    verified: true,
-  },
-
-  spicy_wings: {
-    name: "Pikantne skrzydełka",
-    type: "met",
-    subType: "pou",
-    color: "#F76707",
-    kcalPer100g: 235,
-    unitWeights: {
-      opak: 500,
-      szt: 60,
-    },
-    nutrientsPer100g: [15, 8, 18],
-  },
-
-  chicken_nuggets: {
-    name: "Nuggetsy z kurczaka",
-    type: "met",
-    subType: "pou",
-    color: "#F4C27A",
-    kcalPer100g: 241,
-    unitWeights: {
-      opak: 350,
-    },
-    nutrientsPer100g: [12, 18, 14],
-    price: 32,
-    verified: true,
-  },
-
-  rotisserie_chicken: {
-    name: "Kurczak z rożna",
-    type: "met",
-    subType: "pou",
-    color: "#8F411C",
-    kcalPer100g: 167,
-    unitWeights: {
-      kst: 1000,
-    },
-    nutrientsPer100g: [7.2, 0, 25],
-    verified: true,
-  },
-
-  //// MEAT ////
-
+  //// 4. WIEPRZOWINA ////
   pork_loin: {
     name: "Schab wieprzowy",
     type: "met",
     color: "#F2A7A0",
-    kcalPer100g: 190,
     unitWeights: {
       plas: 72,
       opak: 360,
     },
+    kcalPer100g: 190,
     nutrientsPer100g: [10, 0, 22],
     price: 33,
   },
@@ -332,11 +369,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     name: "Karkówka",
     type: "met",
     color: "#D97C7C",
-    kcalPer100g: 250,
     unitWeights: {
       plas: 100,
       opak: 500,
     },
+    kcalPer100g: 250,
     nutrientsPer100g: [22, 0, 18],
     price: 30,
   },
@@ -345,93 +382,92 @@ export const iMET: Record<IngId, IngredientItem> = {
     name: "Szynka ze schabu",
     type: "met",
     color: "#E57373",
+    unitWeights: {
+      opak: 500,
+    },
     kcalPer100g: 145,
-    unitWeights: {
-      opak: 500,
-    },
     nutrientsPer100g: [6, 1, 21],
-  },
-
-  pork_ground: {
-    name: "Mięso mielone wieprzowe",
-    type: "met",
-    color: "#E8A0A0",
-    kcalPer100g: 263,
-    unitWeights: {
-      opak: 400,
-    },
-    nutrientsPer100g: [23, 0, 17],
-    price: 24,
-  },
-
-  pork_stew: {
-    name: "Mięso wieprzowe na gulasz",
-    type: "met",
-    color: "#C96F6F",
-    kcalPer100g: 242,
-    unitWeights: {
-      opak: 500,
-    },
-    nutrientsPer100g: [20, 0, 18],
-    price: 26,
   },
 
   pork_tenderloin: {
     name: "Polędwica wieprzowa",
     type: "met",
     color: "#F5B5B0",
-    kcalPer100g: 143,
     unitWeights: {
       plas: 60,
       opak: 600,
     },
+    kcalPer100g: 143,
     nutrientsPer100g: [4, 0, 26],
-  },
-
-  pork_ribs: {
-    name: "Żeberka wieprzowe",
-    type: "met",
-    color: "#B85C5C",
-    kcalPer100g: 291,
-    unitWeights: {
-      szt: 80,
-    },
-    nutrientsPer100g: [24, 0, 17],
-    price: 24,
   },
 
   pork_shoulder: {
     name: "Łopatka wieprzowa",
     type: "met",
     color: "#C97A7A",
-    kcalPer100g: 250,
     unitWeights: {},
+    kcalPer100g: 250,
     nutrientsPer100g: [20, 0, 17],
+  },
+
+  pork_stew: {
+    name: "Mięso wieprzowe na gulasz",
+    type: "met",
+    color: "#C96F6F",
+    unitWeights: {
+      opak: 500,
+    },
+    kcalPer100g: 242,
+    nutrientsPer100g: [20, 0, 18],
+    price: 26,
+  },
+
+  pork_ribs: {
+    name: "Żeberka wieprzowe",
+    type: "met",
+    color: "#B85C5C",
+    unitWeights: {
+      szt: 80,
+    },
+    kcalPer100g: 291,
+    nutrientsPer100g: [24, 0, 17],
+    price: 24,
+  },
+
+  pork_ground: {
+    name: "Mięso mielone wieprzowe",
+    type: "met",
+    color: "#E8A0A0",
+    unitWeights: {
+      opak: 400,
+    },
+    kcalPer100g: 263,
+    nutrientsPer100g: [23, 0, 17],
+    price: 24,
   },
 
   pork_ground_with_beef: {
     name: "Mięso mielone wieprzowo-wołowe",
     type: "met",
     color: "#C38A8A",
-    kcalPer100g: 191,
     unitWeights: {
       opak: 400,
     },
+    kcalPer100g: 191,
     nutrientsPer100g: [13, 0.5, 18],
     price: 24,
     verified: true,
   },
 
-  //////////////////////////////
-
+  //// 5. WOŁOWINA I JAGNIĘCINA ////
   beef_stew: {
     name: "Mięso wołowe na gulasz",
     type: "met",
     color: "#8B3A3A",
-    kcalPer100g: 215,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 215,
     nutrientsPer100g: [15, 0, 21],
     price: 55,
   },
@@ -440,10 +476,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     name: "Mięso mielone wołowe",
     type: "met",
     color: "#A94442",
-    kcalPer100g: 250,
     unitWeights: {
       opak: 400,
     },
+    kcalPer100g: 250,
     nutrientsPer100g: [20, 0, 17],
     price: 42.5,
   },
@@ -453,10 +489,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     group: "steak",
     type: "met",
     color: "#7B2D2D",
-    kcalPer100g: 250,
     unitWeights: {
       szt: 300,
     },
+    kcalPer100g: 250,
     nutrientsPer100g: [20, 0, 18],
     price: 70,
   },
@@ -466,10 +502,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     group: "steak",
     type: "met",
     color: "#9E3F32",
-    kcalPer100g: 220,
     unitWeights: {
       szt: 300,
     },
+    kcalPer100g: 220,
     nutrientsPer100g: [27, 0, 12],
     price: 69.9,
   },
@@ -506,13 +542,13 @@ export const iMET: Record<IngId, IngredientItem> = {
     name: "Porcja rosołowa wołowa",
     type: "met",
     color: "#B56A52",
+    unitWeights: {
+      opak: 500,
+    },
     kcalPer100g: 180,
-    unitWeights: { opak: 500 },
     nutrientsPer100g: [12, 0, 18],
     price: 27.9,
   },
-
-  //////////////////////////////
 
   mutton: {
     name: "Jagnięcina",
@@ -522,59 +558,17 @@ export const iMET: Record<IngId, IngredientItem> = {
     nutrientsPer100g: [21, 0, 25],
   },
 
-  //////////////////////////////
-
-  burger_patties: {
-    name: "Kotleciki hamburgerowe",
-    type: "met",
-    color: "#6D4C41",
-    kcalPer100g: 255,
-    unitWeights: {
-      szt: 50,
-      opak: 250,
-    },
-    nutrientsPer100g: [20, 3, 17],
-    price: 9.9,
-  },
-
-  pork_knuckle_ready: {
-    name: "Golonka gotowa",
-    type: "met",
-    color: "#A05A4A",
-    kcalPer100g: 280,
-    unitWeights: {
-      szt: 500,
-    },
-    nutrientsPer100g: [24, 0, 20],
-    price: 28,
-  },
-
-  //// PROCESSED ////
-
-  mortadella: {
-    name: "Mortadela",
-    type: "met",
-    subType: "crd",
-    color: "#F4A6A6",
-    kcalPer100g: 280,
-    unitWeights: {
-      plas: 30,
-      szt: 500,
-      opak: 500,
-    },
-    nutrientsPer100g: [23, 3, 12],
-  },
-
+  //// 6. WĘDLINY, SZYNKI I BOCZKI ////
   ham_slices: {
     name: "Szynka",
     type: "met",
     subType: "crd",
     color: "#F28B82",
-    kcalPer100g: 102,
     unitWeights: {
       plas: 15,
       opak: 140,
     },
+    kcalPer100g: 102,
     nutrientsPer100g: [2, 3, 18],
     price: 40,
     verified: true,
@@ -585,11 +579,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#F6A6A1",
-    kcalPer100g: 108,
     unitWeights: {
       plas: 15,
       opak: 140,
     },
+    kcalPer100g: 108,
     nutrientsPer100g: [2, 4, 18],
     price: 40,
   },
@@ -599,11 +593,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#E9967A",
-    kcalPer100g: 99,
     unitWeights: {
       plas: 12,
       opak: 100,
     },
+    kcalPer100g: 99,
     nutrientsPer100g: [2.6, 1, 18],
     price: 50,
     verified: true,
@@ -614,11 +608,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#F4B6A6",
-    kcalPer100g: 110,
     unitWeights: {
       plas: 15,
       opak: 250,
     },
+    kcalPer100g: 110,
     nutrientsPer100g: [4, 2, 16],
     price: 40,
     verified: true,
@@ -629,11 +623,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#F6C1B4",
-    kcalPer100g: 126,
     unitWeights: {
       plas: 15,
       opak: 250,
     },
+    kcalPer100g: 126,
     nutrientsPer100g: [5, 2, 18],
     price: 40,
   },
@@ -643,11 +637,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#D97B66",
-    kcalPer100g: 121,
     unitWeights: {
       plas: 15,
       opak: 250,
     },
+    kcalPer100g: 121,
     nutrientsPer100g: [4, 2.8, 18],
     price: 40,
     verified: true,
@@ -658,12 +652,26 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#E07A73",
-    kcalPer100g: 145,
     unitWeights: {
       plas: 15,
       opak: 140,
     },
+    kcalPer100g: 145,
     nutrientsPer100g: [3, 9, 13],
+  },
+
+  mortadella: {
+    name: "Mortadela",
+    type: "met",
+    subType: "crd",
+    color: "#F4A6A6",
+    unitWeights: {
+      plas: 30,
+      szt: 500,
+      opak: 500,
+    },
+    kcalPer100g: 280,
+    nutrientsPer100g: [23, 3, 12],
   },
 
   salami: {
@@ -671,11 +679,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#A63D40",
-    kcalPer100g: 413,
     unitWeights: {
       plas: 10,
       opak: 160,
     },
+    kcalPer100g: 413,
     nutrientsPer100g: [36, 1.5, 20],
     price: 52.5,
     verified: true,
@@ -686,12 +694,39 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#A63D40",
-    kcalPer100g: 413,
     unitWeights: {
       plas: 2.5,
       opak: 80,
     },
+    kcalPer100g: 413,
     nutrientsPer100g: [36, 1.5, 20],
+  },
+
+  pepperoni: {
+    name: "Pepperoni",
+    type: "met",
+    subType: "crd",
+    color: "#B71C1C",
+    unitWeights: {
+      plas: 5,
+      opak: 100,
+    },
+    kcalPer100g: 460,
+    nutrientsPer100g: [40, 1, 23],
+  },
+
+  chorizo: {
+    name: "Chorizo",
+    type: "met",
+    subType: "crd",
+    color: "#C62828",
+    unitWeights: {
+      plas: 6,
+      opak: 100,
+    },
+    kcalPer100g: 455,
+    nutrientsPer100g: [38, 1, 24],
+    price: 133,
   },
 
   bacon_slices: {
@@ -699,12 +734,14 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#B56576",
-    kcalPer100g: 518,
     unitWeights: {
       plas: 15,
       opak: 120,
     },
-    nutrientsPer100g: [53, 1, 37],
+    kcalPer100g: 274,
+    nutrientsPer100g: [23, 0.6, 16],
+    price: 58.5,
+    verified: true,
   },
 
   bacon_block: {
@@ -712,10 +749,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#8D4A43",
-    kcalPer100g: 301,
     unitWeights: {
       opak: 250,
     },
+    kcalPer100g: 301,
     nutrientsPer100g: [27, 0.5, 14],
     price: 28.9,
     verified: true,
@@ -726,11 +763,13 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#D98C6B",
-    kcalPer100g: 450,
     unitWeights: {
       plas: 15,
     },
-    nutrientsPer100g: [45, 0, 12],
+    kcalPer100g: 274,
+    nutrientsPer100g: [23, 0.6, 16],
+    price: 58.5,
+    verified: true,
   },
 
   brewed_bacon: {
@@ -738,23 +777,24 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#E7A07A",
-    kcalPer100g: 400,
     unitWeights: {
       plas: 15,
     },
+    kcalPer100g: 400,
     nutrientsPer100g: [38, 0, 14],
   },
 
+  //// 7. KIEŁBASY, PARÓWKI I PASZTETY ////
   sausage: {
     name: "Kiełbasa",
     type: "met",
     subType: "crd",
     color: "#C06C5B",
-    kcalPer100g: 227,
     unitWeights: {
       peto: 250,
       opak: 500,
     },
+    kcalPer100g: 227,
     nutrientsPer100g: [18.4, 2, 13.1],
     price: 23.8,
     verified: true,
@@ -765,11 +805,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#8D6E63",
-    kcalPer100g: 320,
     unitWeights: {
       szt: 120,
       opak: 400,
     },
+    kcalPer100g: 320,
     nutrientsPer100g: [27, 1, 18],
   },
 
@@ -788,40 +828,28 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#D7CCC8",
-    kcalPer100g: 260,
     unitWeights: {
       szt: 80,
       opak: 500,
     },
+    kcalPer100g: 260,
     nutrientsPer100g: [12, 0, 23],
     price: 27,
   },
 
-  pepperoni: {
-    name: "Pepperoni",
+  cooked_kabanos: {
+    name: "Kabanosy parzone",
     type: "met",
     subType: "crd",
-    color: "#B71C1C",
-    kcalPer100g: 460,
+    color: "#B76A50",
     unitWeights: {
-      plas: 5,
-      opak: 100,
+      opak: 230,
+      peto: 23,
     },
-    nutrientsPer100g: [40, 1, 23],
-  },
-
-  chorizo: {
-    name: "Chorizo",
-    type: "met",
-    subType: "crd",
-    color: "#C62828",
-    kcalPer100g: 455,
-    unitWeights: {
-      plas: 6,
-      opak: 100,
-    },
-    nutrientsPer100g: [38, 1, 24],
-    price: 133,
+    kcalPer100g: 468,
+    nutrientsPer100g: [39, 7.4, 21],
+    price: 58.7,
+    verified: true,
   },
 
   sausages: {
@@ -829,10 +857,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#B85C4C",
-    kcalPer100g: 252,
     unitWeights: {
       szt: 50,
     },
+    kcalPer100g: 252,
     nutrientsPer100g: [21, 2.7, 13],
     price: 16.4,
     verified: true,
@@ -843,11 +871,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#B65A4A",
-    kcalPer100g: 260,
     unitWeights: {
       szt: 50,
       opak: 700,
     },
+    kcalPer100g: 260,
     nutrientsPer100g: [22, 3.1, 12],
     price: 16.4,
     verified: true,
@@ -858,11 +886,11 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#D9A06C",
-    kcalPer100g: 220,
     unitWeights: {
       szt: 50,
       opak: 700,
     },
+    kcalPer100g: 220,
     nutrientsPer100g: [17, 3.5, 14],
     price: 14.3,
   },
@@ -871,12 +899,12 @@ export const iMET: Record<IngId, IngredientItem> = {
     name: "Parówki Berlinki",
     type: "met",
     subType: "crd",
-    color: "#D68E56 ",
-    kcalPer100g: 207,
+    color: "#D68E56",
     unitWeights: {
       szt: 45,
       opak: 225,
     },
+    kcalPer100g: 207,
     nutrientsPer100g: [16, 2.8, 13],
     price: 22,
     verified: true,
@@ -887,8 +915,8 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#D98B83",
-    kcalPer100g: 278,
     unitWeights: {},
+    kcalPer100g: 278,
     nutrientsPer100g: [24, 1.5, 14],
     verified: true,
   },
@@ -898,10 +926,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#A85A4A",
-    kcalPer100g: 280,
     unitWeights: {
       szt: 75,
     },
+    kcalPer100g: 280,
     nutrientsPer100g: [25, 2, 14],
     verified: true,
   },
@@ -911,27 +939,12 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "crd",
     color: "#D98B62",
-    kcalPer100g: 247,
     unitWeights: {
       szt: 50,
     },
+    kcalPer100g: 247,
     nutrientsPer100g: [19, 0.4, 18.5],
     price: 31.1,
-    verified: true,
-  },
-
-  cooked_kabanos: {
-    name: "Kabanosy parzone",
-    type: "met",
-    subType: "crd",
-    color: "#B76A50",
-    kcalPer100g: 468,
-    unitWeights: {
-      opak: 230,
-      peto: 23,
-    },
-    nutrientsPer100g: [39, 7.4, 21],
-    price: 58.7,
     verified: true,
   },
 
@@ -941,10 +954,10 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "can",
     color: "#A1887F",
-    kcalPer100g: 187,
     unitWeights: {
       opak: 131,
     },
+    kcalPer100g: 187,
     nutrientsPer100g: [14, 6.7, 12.4],
   },
 
@@ -954,103 +967,108 @@ export const iMET: Record<IngId, IngredientItem> = {
     type: "met",
     subType: "can",
     color: "#e9cebd",
-    kcalPer100g: 237,
-    nutrientsPer100g: [20, 3.5, 10],
     unitWeights: {
       opak: 300,
     },
+    kcalPer100g: 237,
+    nutrientsPer100g: [20, 3.5, 10],
     price: 9.3,
     verified: true,
   },
 
-  //// EGGS ////
-
-  egg: {
-    name: "Jajko",
+  //// 8. GOTOWE PRODUKTY MIĘSNE ////
+  chicken_breaded_fillets: {
+    name: "Panierowane filety z kurczaka",
     type: "met",
-    subType: "egg",
-    color: "#FFEC99",
-    kcalPer100g: 151,
+    subType: "pou",
+    color: "#E8B064",
     unitWeights: {
+      opak: 400,
+      szt: 100,
+    },
+    kcalPer100g: 225,
+    nutrientsPer100g: [10.5, 16.5, 15.5],
+    price: 40,
+  },
+
+  spicy_tenderloins: {
+    name: "Pikantne polędwiczki",
+    type: "met",
+    subType: "pou",
+    color: "#F76707",
+    unitWeights: {
+      opak: 400,
       szt: 60,
     },
-    nutrientsPer100g: [10.9, 0.9, 12.4],
-    price: 19.2,
+    kcalPer100g: 162,
+    nutrientsPer100g: [6.5, 6.4, 19],
+    price: 37.5,
+    verified: true,
   },
 
-  egg_yolk: {
-    name: "Żółtko",
+  spicy_wings: {
+    name: "Pikantne skrzydełka",
     type: "met",
-    subType: "egg",
-    color: "#FBC02D",
-    kcalPer100g: 322,
+    subType: "pou",
+    color: "#F76707",
     unitWeights: {
-      szt: 17,
+      opak: 500,
+      szt: 60,
     },
-    nutrientsPer100g: [16, 0.6, 16],
+    kcalPer100g: 235,
+    nutrientsPer100g: [15, 8, 18],
   },
 
-  egg_white: {
-    name: "Białko",
+  chicken_nuggets: {
+    name: "Nuggetsy z kurczaka",
     type: "met",
-    subType: "egg",
-    color: "#FAFAFA",
-    kcalPer100g: 52,
+    subType: "pou",
+    color: "#F4C27A",
     unitWeights: {
-      szt: 43,
+      opak: 350,
     },
-    nutrientsPer100g: [0.2, 0.7, 10.9],
+    kcalPer100g: 241,
+    nutrientsPer100g: [12, 18, 14],
+    price: 32,
+    verified: true,
   },
 
-  eggs_quail: {
-    name: "Jaja przepiórcze",
+  rotisserie_chicken: {
+    name: "Kurczak z rożna",
     type: "met",
-    subType: "egg",
-    color: "#D7CCC8",
-    kcalPer100g: 158,
+    subType: "pou",
+    color: "#8F411C",
     unitWeights: {
-      szt: 10,
-      opak: 180,
+      kst: 1000,
     },
-    nutrientsPer100g: [11, 0.4, 13],
+    kcalPer100g: 167,
+    nutrientsPer100g: [7.2, 0, 25],
+    verified: true,
   },
 
-  eggs_duck: {
-    name: "Jaja kacze",
+  burger_patties: {
+    name: "Kotleciki hamburgerowe",
     type: "met",
-    subType: "egg",
-    color: "#EFEBE9",
-    kcalPer100g: 185,
+    color: "#6D4C41",
     unitWeights: {
-      szt: 70,
-      opak: 420,
+      szt: 50,
+      opak: 250,
     },
-    nutrientsPer100g: [13.8, 0.8, 12.8],
+    kcalPer100g: 259,
+    nutrientsPer100g: [20, 8.9, 12],
+    price: 9.9,
+    verified: true,
   },
 
-  eggs_guinea_fowl: {
-    name: "Jaja perlicze",
+  pork_knuckle_ready: {
+    name: "Golonka gotowa",
     type: "met",
-    subType: "egg",
-    color: "#D7CCC8",
-    kcalPer100g: 160,
+    color: "#A05A4A",
     unitWeights: {
-      szt: 40,
-      opak: 400,
+      szt: 500,
     },
-    nutrientsPer100g: [12, 0.5, 13],
-  },
-
-  eggs_goose: {
-    name: "Jaja gęsie",
-    type: "met",
-    subType: "egg",
-    color: "#FAFAFA",
-    kcalPer100g: 185,
-    unitWeights: {
-      szt: 140,
-      opak: 700,
-    },
-    nutrientsPer100g: [13.5, 0.7, 13.9],
+    kcalPer100g: 280,
+    nutrientsPer100g: [24, 0, 20],
+    price: 28,
   },
 };

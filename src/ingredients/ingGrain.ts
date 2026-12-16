@@ -1,64 +1,70 @@
 import type { IngredientItem } from "../types";
 
 type IngId =
-  //// GRAINS ////
+  //// 1. MĄKI, SKROBIE I PANIERKI ////
   | "flour"
   | "flour_type_450"
-  | "wheat_flour"
-  | "potato_starch"
-  | "corn_flour"
+  | "wheat_flour" // flour_wheat
+  | "potato_starch" // flour_potato_starch
+  | "corn_flour" // flour_corn
   | "breadcrumbs"
   | "breadcrumbs_corn"
+
+  //// 2. RYŻE ////
   | "rice"
   | "rice_basmati"
   | "rice_long_grain"
   | "rice_sushi"
-  | "couscous"
-  | "semolina"
-  | "bulgur"
-  | "buckwheat"
-  | "millet_groats"
-  | "barley_groats"
 
-  //// PASTA ////
-  | "fusilli_pasta"
-  | "spaghetti_pasta"
-  | "thin_pasta"
-  | "lazanki_pasta"
-  | "penne_pasta"
-  | "macaroni_pasta"
-  | "lasagne_pasta"
-  | "fettuccine_pasta"
-  | "bow_tie_pasta"
-  | "tagliatelle_pasta"
-  | "tortellini_pasta"
-  | "rice_noodles"
-  | "thin_rice_noodles"
-  | "egg_noodles"
-  | "konjac_noodles"
+  //// 3. KASZE ////
+  | "couscous" // groats_couscous
+  | "semolina" // groats_semolina
+  | "bulgur" // groats_bulgur
+  | "buckwheat" // groats_buckwheat
+  | "millet_groats" // groats_millet
+  | "barley_groats" // groats_barley
 
-  //// PROCESSED ////
+  //// 4. MAKARONY TRADYCYJNE I NADZIEWANE ////
+  | "fusilli_pasta" // pasta_fusilli
+  | "spaghetti_pasta" // pasta_spaghetti
+  | "thin_pasta" // pasta_thin
+  | "lazanki_pasta" // pasta_lazanki
+  | "penne_pasta" // pasta_penne
+  | "macaroni_pasta" // pasta_macaroni
+  | "lasagne_pasta" // pasta_lasagne
+  | "fettuccine_pasta" // pasta_fettuccine
+  | "bow_tie_pasta" // pasta_bow_tie
+  | "tagliatelle_pasta" // pasta_tagliatelle
+  | "tortellini_pasta" // pasta_tortellini
+
+  //// 5. MAKARONY AZJATYCKIE I SPECJALNE ////
+  | "rice_noodles" // noodles_rice
+  | "thin_rice_noodles" // noodles_rice_thin
+  | "egg_noodles" // noodles_egg
+  | "konjac_noodles" // noodles_konjac
+
+  //// 6. PŁATKI ŚNIADANIOWE I PRODUKTY ZBOŻOWE ////
+  | "oat_flakes" // flakes_oat
+  | "cornflakes" // flakes_corn
+  | "cheerios" // flakes_cheerios
+  | "cini_mini" // flakes_cini_mini
   | "rice_paper"
+  | "wonton_dough"
   | "cupcake_mix"
-  | "oat_flakes"
-  | "cornflakes"
-  | "cheerios"
-  | "cini_mini"
-  | "grain_coffee"
-  | "wonton_dough";
+  | "grain_coffee";
 
 export const iGRN: Record<IngId, IngredientItem> = {
-  //// GRAINS ////
+  //// 1. MĄKI, SKROBIE I PANIERKI ////
   flour: {
     name: "Mąka",
     type: "grn",
     color: "#F5F5F0",
-    kcalPer100g: 345,
     unitWeights: {
       lz: 12,
       szk: 160,
       opak: 500,
     },
+    kcalPer100g: 345,
     nutrientsPer100g: [1.2, 71, 11],
     price: 1.7,
     verified: true,
@@ -68,12 +74,12 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Mąka tortowa typ 450",
     type: "grn",
     color: "#F5F5F0",
-    kcalPer100g: 345,
     unitWeights: {
       lz: 12,
       szk: 160,
       opak: 500,
     },
+    kcalPer100g: 345,
     nutrientsPer100g: [1.2, 71, 11],
     price: 1.7,
   },
@@ -82,12 +88,12 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Mąka pszenna",
     type: "grn",
     color: "#F5F5F0",
-    kcalPer100g: 345,
     unitWeights: {
       lz: 12,
       szk: 160,
       opak: 500,
     },
+    kcalPer100g: 345,
     nutrientsPer100g: [1.2, 71, 11],
     price: 1.7,
     verified: true,
@@ -97,11 +103,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Mąka ziemniaczana",
     type: "grn",
     color: "#F5F5A1",
-    kcalPer100g: 348,
     unitWeights: {
       lzi: 4,
       lz: 12,
     },
+    kcalPer100g: 348,
     nutrientsPer100g: [0.3, 86.0, 0.1],
     price: 5.5,
   },
@@ -110,10 +116,10 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Mąka kukurydziana",
     type: "grn",
     color: "#E5C65B",
-    kcalPer100g: 360,
     unitWeights: {
       lz: 10,
     },
+    kcalPer100g: 360,
     nutrientsPer100g: [3.9, 76, 7],
   },
 
@@ -121,11 +127,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Bułka tarta",
     type: "grn",
     color: "#D7A86E",
-    kcalPer100g: 351,
     unitWeights: {
       lz: 10,
       lzi: 3,
     },
+    kcalPer100g: 351,
     nutrientsPer100g: [2, 76, 10],
     price: 7.3,
     verified: true,
@@ -135,26 +141,27 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Panierka kukurydziana",
     type: "grn",
     color: "#F4C430",
-    kcalPer100g: 389,
     unitWeights: {
       lzi: 3,
       lz: 10,
       opak: 200,
     },
+    kcalPer100g: 389,
     nutrientsPer100g: [2, 82, 9.1],
     price: 15,
     verified: true,
   },
 
+  //// 2. RYŻE ////
   rice: {
     name: "Ryż",
     type: "grn",
     color: "#FAFAFA",
-    kcalPer100g: 350,
     unitWeights: {
       szt: 100,
       opak: 400,
     },
+    kcalPer100g: 350,
     nutrientsPer100g: [1.1, 75, 8.9],
     price: 5,
     verified: true,
@@ -164,12 +171,12 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Ryż basmati",
     type: "grn",
     color: "#FFF8E1",
-    kcalPer100g: 350,
-    nutrientsPer100g: [0.8, 77.8, 8.7],
     unitWeights: {
       lz: 15,
       szk: 180,
     },
+    kcalPer100g: 350,
+    nutrientsPer100g: [0.8, 77.8, 8.7],
     price: 12.5,
     verified: true,
   },
@@ -178,13 +185,13 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Ryż długoziarnisty",
     type: "grn",
     color: "#F5F0E6",
-    kcalPer100g: 349,
     unitWeights: {
       szk: 185,
       lz: 15,
       szt: 100,
       opak: 400,
     },
+    kcalPer100g: 349,
     nutrientsPer100g: [0.7, 78.5, 7.2],
     price: 5,
     verified: true,
@@ -194,23 +201,24 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Ryż do sushi",
     type: "grn",
     color: "#E8D9B5",
-    kcalPer100g: 350,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 350,
     nutrientsPer100g: [0.5, 80, 6.3],
     price: 10,
     verified: true,
   },
 
+  //// 3. KASZE ////
   couscous: {
     name: "Kasza kuskus",
     type: "grn",
     color: "#F0D9A7",
-    kcalPer100g: 347,
     unitWeights: {
       opak: 250,
     },
+    kcalPer100g: 347,
     nutrientsPer100g: [2.3, 67, 13],
   },
 
@@ -218,10 +226,10 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Kasza manna",
     type: "grn",
     color: "#F4C96B",
-    kcalPer100g: 360,
     unitWeights: {
       lz: 13,
     },
+    kcalPer100g: 360,
     nutrientsPer100g: [1, 73, 12],
   },
 
@@ -229,11 +237,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Kasza bulgur",
     type: "grn",
     color: "#DDBB72",
-    kcalPer100g: 329,
     unitWeights: {
       szk: 200,
       opak: 400,
     },
+    kcalPer100g: 329,
     nutrientsPer100g: [1.4, 62, 10],
     price: 8,
     verified: true,
@@ -243,11 +251,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Kasza gryczana",
     type: "grn",
     color: "#8D6E63",
-    kcalPer100g: 347,
     unitWeights: {
       szk: 180,
       opak: 100,
     },
+    kcalPer100g: 347,
     nutrientsPer100g: [3.1, 63.4, 13.5],
     verified: true,
   },
@@ -256,12 +264,12 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Kasza jaglana",
     type: "grn",
     color: "#FDD835",
-    kcalPer100g: 378,
     unitWeights: {
       lz: 15,
       szk: 200,
       opak: 100,
     },
+    kcalPer100g: 378,
     nutrientsPer100g: [11, 73, 4],
   },
 
@@ -269,25 +277,24 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Kasza jęczmienna",
     type: "grn",
     color: "#D7CCC8",
-    kcalPer100g: 354,
     unitWeights: {
       lz: 15,
       szk: 200,
       opak: 100,
     },
+    kcalPer100g: 354,
     nutrientsPer100g: [10, 74, 2],
   },
 
-  //// PASTA ////
-
+  //// 4. MAKARONY TRADYCYJNE I NADZIEWANE ////
   fusilli_pasta: {
     name: "Makaron świderki",
     type: "grn",
     color: "#F6D365",
-    kcalPer100g: 375,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 375,
     nutrientsPer100g: [2.1, 74, 13],
     verified: true,
   },
@@ -296,10 +303,10 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron spaghetti",
     type: "grn",
     color: "#F4D03F",
-    kcalPer100g: 359,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 359,
     nutrientsPer100g: [1.9, 72, 12],
     price: 6,
     verified: true,
@@ -309,10 +316,10 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron nitki",
     type: "grn",
     color: "#F7DC6F",
-    kcalPer100g: 361,
     unitWeights: {
       opak: 250,
     },
+    kcalPer100g: 361,
     nutrientsPer100g: [1.2, 73, 11],
     price: 10,
     verified: true,
@@ -322,11 +329,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron łazanki",
     type: "grn",
     color: "#E6C15A",
-    kcalPer100g: 354,
     unitWeights: {
       opak: 500,
       szk: 250,
     },
+    kcalPer100g: 354,
     nutrientsPer100g: [1.5, 71, 12],
     verified: true,
   },
@@ -335,11 +342,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron penne",
     type: "grn",
     color: "#E6C15A",
-    kcalPer100g: 375,
     unitWeights: {
       opak: 500,
       szk: 250,
     },
+    kcalPer100g: 375,
     nutrientsPer100g: [2.1, 74, 13],
     price: 6.8,
     verified: true,
@@ -349,11 +356,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron macaroni",
     type: "grn",
     color: "#F7DC6F",
-    kcalPer100g: 353,
     unitWeights: {
       opak: 500,
       szk: 250,
     },
+    kcalPer100g: 353,
     nutrientsPer100g: [1.6, 71, 12],
     verified: true,
   },
@@ -362,10 +369,10 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron lasagna",
     type: "grn",
     color: "#E4BE63",
-    kcalPer100g: 348,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 348,
     nutrientsPer100g: [1.1, 71, 12],
     verified: true,
   },
@@ -374,10 +381,10 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron fettuccine",
     type: "grn",
     color: "#F2D39B",
-    kcalPer100g: 350,
     unitWeights: {
       opak: 500,
     },
+    kcalPer100g: 350,
     nutrientsPer100g: [2, 72, 12],
     price: 16,
   },
@@ -386,11 +393,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron kokardki",
     type: "grn",
     color: "#FFF8E1",
-    kcalPer100g: 363,
     unitWeights: {
       lz: 15,
       szk: 100,
     },
+    kcalPer100g: 363,
     nutrientsPer100g: [1.5, 71.1, 14.5],
     price: 7,
     verified: true,
@@ -400,10 +407,10 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron tagliatelle",
     type: "grn",
     color: "#F2D27A",
-    kcalPer100g: 350,
     unitWeights: {
       opak: 400,
     },
+    kcalPer100g: 350,
     nutrientsPer100g: [1.5, 71.2, 12.4],
     price: 14,
     verified: true,
@@ -413,21 +420,22 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron Tortellini",
     type: "grn",
     color: "#E8C27A",
-    kcalPer100g: 290,
-    nutrientsPer100g: [8.0, 48.0, 11.0],
     unitWeights: {
       opak: 250,
     },
+    kcalPer100g: 290,
+    nutrientsPer100g: [8.0, 48.0, 11.0],
   },
 
+  //// 5. MAKARONY AZJATYCKIE I SPECJALNE ////
   rice_noodles: {
     name: "Makaron ryżowy",
     type: "grn",
     color: "#F8F1E5",
-    kcalPer100g: 352,
     unitWeights: {
       opak: 200,
     },
+    kcalPer100g: 352,
     nutrientsPer100g: [0.5, 85, 2.1],
     price: 6.3,
     verified: true,
@@ -437,11 +445,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Cienki makaron ryżowy",
     type: "grn",
     color: "#F5F5F0",
-    kcalPer100g: 354,
-    nutrientsPer100g: [0.7, 78.5, 7.8],
     unitWeights: {
       opak: 200,
     },
+    kcalPer100g: 354,
+    nutrientsPer100g: [0.7, 78.5, 7.8],
     price: 27.5,
     verified: true,
   },
@@ -450,9 +458,11 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron jajeczny",
     type: "grn",
     color: "#E5C158",
+    unitWeights: {
+      opak: 250,
+    },
     kcalPer100g: 354,
     nutrientsPer100g: [3, 67, 13],
-    unitWeights: { opak: 250 },
     price: 24,
     verified: true,
   },
@@ -461,24 +471,25 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Makaron konjac",
     type: "grn",
     color: "#FAFAFA",
+    unitWeights: {
+      opak: 200,
+    },
     kcalPer100g: 10,
-    unitWeights: { opak: 200 },
     nutrientsPer100g: [0, 0, 0],
     price: 20.4,
   },
 
-  //// PROCESSED ////
-
+  //// 6. PŁATKI ŚNIADANIOWE I PRODUKTY ZBOŻOWE ////
   oat_flakes: {
     name: "Płatki owsiane",
     type: "grn",
     color: "#D8B589",
-    kcalPer100g: 364,
-    nutrientsPer100g: [6.9, 55.1, 14.2],
     unitWeights: {
       szk: 120,
       opak: 500,
     },
+    kcalPer100g: 364,
+    nutrientsPer100g: [6.9, 55.1, 14.2],
     price: 5.5,
     verified: true,
   },
@@ -488,10 +499,10 @@ export const iGRN: Record<IngId, IngredientItem> = {
     type: "grn",
     subType: "bag",
     color: "#FDD835",
-    kcalPer100g: 382,
     unitWeights: {
       opak: 250,
     },
+    kcalPer100g: 382,
     nutrientsPer100g: [1.4, 82.9, 7.4],
     verified: true,
   },
@@ -501,12 +512,12 @@ export const iGRN: Record<IngId, IngredientItem> = {
     type: "grn",
     subType: "bag",
     color: "#D9A441",
-    kcalPer100g: 370,
     unitWeights: {
       lzi: 10,
       szk: 30,
       opak: 250,
     },
+    kcalPer100g: 370,
     nutrientsPer100g: [6, 75, 8],
     price: 26.7,
   },
@@ -516,12 +527,12 @@ export const iGRN: Record<IngId, IngredientItem> = {
     type: "grn",
     subType: "bag",
     color: "#B86B3C",
-    kcalPer100g: 412,
     unitWeights: {
       lzi: 10,
       szk: 30,
       opak: 250,
     },
+    kcalPer100g: 412,
     nutrientsPer100g: [9, 73.4, 6.1],
     price: 26.7,
     verified: true,
@@ -531,40 +542,14 @@ export const iGRN: Record<IngId, IngredientItem> = {
     name: "Papier ryżowy",
     type: "grn",
     color: "#FBFBFA",
-    kcalPer100g: 340,
     unitWeights: {
       szt: 10,
       opak: 250,
     },
+    kcalPer100g: 340,
     nutrientsPer100g: [0.5, 84, 0.5],
     price: 32,
     verified: true,
-  },
-
-  cupcake_mix: {
-    name: "Mieszanka w proszku do babeczek",
-    type: "grn",
-    color: "#eaeaea",
-    kcalPer100g: 354,
-    nutrientsPer100g: [19, 40, 4.9],
-    unitWeights: {
-      opak: 335,
-    },
-    price: 19.1,
-  },
-
-  grain_coffee: {
-    name: "Kawa zbożowa",
-    type: "grn",
-    subType: "ben",
-    color: "#6D4C41",
-    kcalPer100g: 360,
-    unitWeights: {
-      lz: 6,
-      lzi: 2,
-    },
-    nutrientsPer100g: [0, 86, 0],
-    price: 150,
   },
 
   wonton_dough: {
@@ -577,5 +562,31 @@ export const iGRN: Record<IngId, IngredientItem> = {
     },
     kcalPer100g: 290,
     nutrientsPer100g: [1, 58, 9],
+  },
+
+  cupcake_mix: {
+    name: "Mieszanka w proszku do babeczek",
+    type: "grn",
+    color: "#eaeaea",
+    unitWeights: {
+      opak: 335,
+    },
+    kcalPer100g: 354,
+    nutrientsPer100g: [19, 40, 4.9],
+    price: 19.1,
+  },
+
+  grain_coffee: {
+    name: "Kawa zbożowa",
+    type: "grn",
+    subType: "ben",
+    color: "#6D4C41",
+    unitWeights: {
+      lz: 6,
+      lzi: 2,
+    },
+    kcalPer100g: 360,
+    nutrientsPer100g: [0, 86, 0],
+    price: 150,
   },
 };
