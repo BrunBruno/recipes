@@ -17,6 +17,7 @@ type IngId =
   | "soy_sauce"
   | "soy_sauce_dark"
   | "soy_sauce_light"
+  | "soy_sauce_kecap_manis"
   | "maggi"
 
   //// 4. SYROPY, MIÓD I EKSTRAKTY ////
@@ -196,6 +197,17 @@ export const iLIQ: Record<IngId, IngredientItem> = {
     kcalPer100g: 53,
     nutrientsPer100g: [0, 4, 6],
     price: 43.3,
+  },
+
+  soy_sauce_kecap_manis: {
+    name: "Kecap manis",
+    type: "liq",
+    color: "#3B2114",
+    unitWeights: {
+      lz: 18,
+    },
+    kcalPer100g: 250,
+    nutrientsPer100g: [0, 60, 0],
   },
 
   maggi: {
