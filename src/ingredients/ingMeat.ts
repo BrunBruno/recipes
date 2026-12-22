@@ -986,9 +986,10 @@ export const iMET: Record<IngId, IngredientItem> = {
       opak: 400,
       szt: 100,
     },
-    kcalPer100g: 225,
-    nutrientsPer100g: [10.5, 16.5, 15.5],
+    kcalPer100g: 172,
+    nutrientsPer100g: [7.3, 8.8, 17],
     price: 40,
+    verified: true,
   },
 
   spicy_tenderloins: {

@@ -169,9 +169,10 @@ export const iSAU: Record<IngId, IngredientItem> = {
       lz: 15,
       lzi: 5,
     },
-    kcalPer100g: 105,
-    nutrientsPer100g: [4.5, 11.0, 4.2],
+    kcalPer100g: 100,
+    nutrientsPer100g: [4.4,10,3.3],
     price: 20,
+    verified:true
   },
 
   mustard_french: {

@@ -16,6 +16,7 @@ const kurczakPoChinsku: Recipe = {
     "kurczak-po-chinsku",
     "kurczak-po-chinsku-2",
     "kurczak-po-chinsku-3",
+    "kurczak-po-chinsku-4",
   ],
   time: 30,
   portions: portions,

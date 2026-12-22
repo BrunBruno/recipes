@@ -113,9 +113,10 @@ export const iFAT: Record<IngId, IngredientItem> = {
       lz: 15,
       lzi: 5,
     },
-    kcalPer100g: 884,
-    nutrientsPer100g: [100, 0, 0],
+    kcalPer100g: 828,
+    nutrientsPer100g: [92, 0, 0],
     price: 60,
+    verified: true,
   },
 
   avocado_oil: {

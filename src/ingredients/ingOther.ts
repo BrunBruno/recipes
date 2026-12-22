@@ -18,6 +18,7 @@ type IngId =
   | "gelatin"
   | "gelatin_bloom_220"
   | "vanilla_flavor"
+  | "sugar_sprinkles"
 
   //// 3. DESERY W PROSZKU (BUDYNIE, KISIELE, GALARETKI) ////
   | "vanilla_pudding" // pudding_vanilla
@@ -228,6 +229,19 @@ export const iOTH: Record<IngId, IngredientItem> = {
     kcalPer100g: 0,
     nutrientsPer100g: [0, 0, 0],
     price: 233,
+  },
+
+  sugar_sprinkles: {
+    name: "Posypka cukrowa",
+    type: "oth",
+    subType: "sug",
+    color: "#F8BBD0",
+    unitWeights: {
+      lzi: 4,
+      opak: 50,
+    },
+    kcalPer100g: 398,
+    nutrientsPer100g: [1, 97, 0],
   },
 
   //// 3. DESERY W PROSZKU (BUDYNIE, KISIELE, GALARETKI) ////

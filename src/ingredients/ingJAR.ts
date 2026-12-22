@@ -797,8 +797,9 @@ export const iJAR: Record<IngId, IngredientItem> = {
     unitWeights: {
       opak: 300,
     },
-    kcalPer100g: 101,
-    nutrientsPer100g: [5.6, 9.9, 0.8],
+    kcalPer100g: 28,
+    nutrientsPer100g: [3.7, 0.3, 2.4],
+    verified: true,
   },
 
   corn_salad: {
